@@ -1225,7 +1225,7 @@ En la UNI, antes de operar números complejos, fíjate en las alternativas: much
           <th style="text-align:left;padding:10px;border-bottom:1px solid #334155;">Materia / Área</th>
           <th style="text-align:left;padding:10px;border-bottom:1px solid #334155;">Tema</th>
           <th style="text-align:center;padding:10px;border-bottom:1px solid #334155;">Conteo real (k/n)</th>
-          <th style="text-align:center;padding:10px;border-bottom:1px solid #334155;">Prob. Recencia</th>
+          <th style="text-align:center;padding:10px;border-bottom:1px solid #334155;">&lambda; Poisson / P(&ge;1)</th>
           <th style="text-align:center;padding:10px;border-bottom:1px solid #334155;">IC Wilson 95%</th>
           <th style="text-align:left;padding:10px;border-bottom:1px solid #334155;">Teorema clave</th>
         </tr>
@@ -1246,19 +1246,19 @@ En la UNI, antes de operar números complejos, fíjate en las alternativas: much
     const mat = sel.value;
     const q = (inp.value || '').toLowerCase().trim();
     const filt = datos.filter(x => (!mat || x.Materia === mat) && (!q || ((x.Tema||'') + ' ' + (x.Materia||'') + ' ' + (x.Area||'') + ' ' + (x.Teorema_Rector||'')).toLowerCase().includes(q)));
-    res.textContent = 'Mostrando ' + filt.length + ' de ' + datos.length + ' temas (medidos sobre 33 PDFs reales legibles 2011–2019).';
+    res.textContent = 'Mostrando ' + filt.length + ' de ' + datos.length + ' temas (medidos sobre 34/36 PDFs reales y 2,003 preguntas segmentadas 2011–2019 (TF-IDF + Poisson)).';
     body.innerHTML = filt.map(x => (
       '<tr style="border-bottom:1px solid #1e293b;">' +
       '<td style="padding:8px 10px;"><strong>' + (x.Materia||'') + '</strong><br><span style="color:#94a3b8;font-size:0.76rem;">' + (x.Area||'') + '</span></td>' +
       '<td style="padding:8px 10px;">' + (x.Tema||'') + '</td>' +
       '<td style="text-align:center;padding:8px 10px;"><strong>' + x.Apariciones_Reales + '/' + x.Total_PDFs_Area_Legibles + '</strong><br><span style="color:#94a3b8;font-size:0.75rem;">' + (x.Frecuencia_Empirica_Pct||'-') + '</span></td>' +
-      '<td style="text-align:center;padding:8px 10px;color:#34d399;font-weight:700;">' + (x.Prob_Recencia_Pct||'-') + '<br><span style="color:#94a3b8;font-weight:400;font-size:0.73rem;">Laplace: ' + (x.Prob_Laplace_Pct||'-') + '</span></td>' +
+      '<td style="text-align:center;padding:8px 10px;color:#34d399;font-weight:700;">&lambda;=' + (x.Lambda_Poisson ?? '-') + ' | ' + (x.Prob_Poisson_AlMenos1_Pct||'-') + '<br><span style="color:#94a3b8;font-weight:400;font-size:0.73rem;">Rec: ' + (x.Prob_Recencia_Pct||'-') + '</span></td>' +
       '<td style="text-align:center;padding:8px 10px;color:#fbbf24;font-size:0.8rem;">' + (x.IC_Wilson_95||'-') + '</td>' +
       '<td style="padding:8px 10px;color:#cbd5e1;">' + (x.Teorema_Rector||'') + '</td>' +
       '</tr>'
     )).join('');
   }
-  fetch('MATRIZ_RECURRENCIA_REAL_UNI.json?v=20261214_real')
+  fetch('MATRIZ_RECURRENCIA_REAL_UNI.json?v=20261214_v3')
     .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
     .then(obj => {
       datos = Array.isArray(obj) ? obj : (obj.temas || []);
