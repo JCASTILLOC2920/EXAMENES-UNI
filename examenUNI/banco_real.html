@@ -4,34 +4,47 @@
   <meta charset="UTF-8">
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Banco Real UNI (2011–2019) — Ultraligero | JC PATH LAB</title>
+  <title>Banco Real UNI (2013–2019) — 1253 Preguntas | JC PATH LAB</title>
   <style>
+    *{box-sizing:border-box;}
     body{margin:0;background:#0b1120;color:#e2e8f0;font-family:system-ui,-apple-system,sans-serif;}
-    .wrap{max-width:1000px;margin:0 auto;padding:20px;}
-    header{background:#0f172a;border-bottom:1px solid #334155;padding:16px 20px;}
-    h1{margin:0;color:#38bdf8;font-size:1.35rem;}
-    .sub{color:#94a3b8;font-size:0.88rem;margin:4px 0 0;}
-    .bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:16px 0;}
-    select,button,input{padding:8px 12px;border-radius:8px;border:1px solid #475569;background:#1e293b;color:#f8fafc;font-size:0.9rem;}
+    .wrap{max-width:1020px;margin:0 auto;padding:16px;}
+    header{background:#0f172a;border-bottom:1px solid #334155;padding:14px 16px;}
+    nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px;}
+    nav a{color:#cbd5e1;text-decoration:none;padding:6px 12px;border-radius:8px;background:#1e293b;border:1px solid #334155;font-size:0.84rem;}
+    nav a.active{background:#0284c7;color:#fff;border-color:#38bdf8;font-weight:600;}
+    h1{margin:0;color:#38bdf8;font-size:1.3rem;}
+    .sub{color:#94a3b8;font-size:0.86rem;margin:4px 0 0;}
+    .bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0;}
+    select,button,input{padding:9px 12px;min-height:42px;border-radius:8px;border:1px solid #475569;background:#1e293b;color:#f8fafc;font-size:0.9rem;}
     button{cursor:pointer;background:#0284c7;border-color:#38bdf8;font-weight:600;}
     button.sec{background:#1e293b;border-color:#475569;}
-    .stats{background:#0f172a;border:1px solid #334155;border-radius:10px;padding:12px 16px;margin-bottom:16px;font-size:0.88rem;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;}
-    .card{background:#0f172a;border:1px solid #334155;border-radius:12px;padding:18px;margin-bottom:14px;}
+    button.warn{background:#b45309;border-color:#f59e0b;}
+    button.ok{background:#047857;border-color:#10b981;}
+    .stats{background:#0f172a;border:1px solid #334155;border-radius:10px;padding:12px 14px;margin-bottom:12px;font-size:0.86rem;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;}
+    .pager{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center;margin:16px 0;}
+    .card{background:#0f172a;border:1px solid #334155;border-radius:12px;padding:16px;margin-bottom:14px;}
     .meta{font-size:0.78rem;color:#38bdf8;margin-bottom:8px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;}
-    .en{font-size:0.98rem;line-height:1.5;margin-bottom:12px;}
-    .opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;background:#1e293b;border:1px solid #334155;border-radius:8px;color:#e2e8f0;font-weight:400;}
+    .en{font-size:0.98rem;line-height:1.52;margin-bottom:12px;}
+    .opt{display:block;width:100%;min-height:44px;text-align:left;margin:6px 0;padding:10px 12px;background:#1e293b;border:1px solid #334155;border-radius:8px;color:#e2e8f0;font-weight:400;font-size:0.94rem;}
     .opt:hover{border-color:#38bdf8;}
-    .opt.ok{background:rgba(16,185,129,0.2);border-color:#10b981;}
-    .opt.bad{background:rgba(239,68,68,0.2);border-color:#ef4444;}
-    .sol{margin-top:10px;padding:10px 12px;background:rgba(56,189,248,0.08);border-left:3px solid #38bdf8;border-radius:6px;font-size:0.88rem;line-height:1.45;display:none;}
-    a{color:#38bdf8;}
+    .opt.ok{background:rgba(16,185,129,0.22);border-color:#10b981;}
+    .opt.bad{background:rgba(239,68,68,0.22);border-color:#ef4444;}
+    .sol{margin-top:10px;padding:10px 12px;background:rgba(56,189,248,0.09);border-left:3px solid #38bdf8;border-radius:6px;font-size:0.88rem;line-height:1.48;display:none;}
+    .timer{font-weight:700;color:#fbbf24;}
   </style>
 </head>
 <body>
   <header>
     <div class="wrap" style="padding:0;">
-      <h1>Banco Real Oficial UNI (2011–2019) — Modo Ultraligero</h1>
-      <p class="sub">Extraído de solucionarios reales de Trilce (<strong>1276 preguntas únicas</strong>, <strong>1198 con solución</strong>, solo <strong>1203 KB</strong> — 97.7% más liviano que el banco sintético de 10 MB). <a href="../index.html">← Volver a Matriz V3</a></p>
+      <nav>
+        <a href="../index.html">Matriz Real V3</a>
+        <a href="banco_real.html" class="active">Banco Real UNI (1253)</a>
+        <a href="index.html">Simulador UNI</a>
+        <a href="../examenIEN/index.html">Simulador IEN</a>
+      </nav>
+      <h1>Banco Real Oficial UNI — Modo Ultraligero con Explicaciones</h1>
+      <p class="sub"><strong>1253 preguntas reales únicas</strong> (1177 con resolución oficial paso a paso de Trilce, <strong>1183 KB</strong>). Funciona 100% autónomo en la web sin depender de servidor local.</p>
     </div>
   </header>
   <div class="wrap">
@@ -43,92 +56,139 @@
         <option value="APTITUD_HUMANIDADES">Aptitud y Humanidades</option>
       </select>
       <select id="fProc"><option value="">Todos los procesos</option></select>
-      <input id="fBus" type="search" placeholder="Buscar palabra en enunciado..." style="min-width:200px;" />
-      <button id="btnResetStats" class="sec">Reiniciar progreso</button>
+      <input id="fBus" type="search" placeholder="Buscar en enunciado..." style="flex:1;min-width:170px;" />
+      <button id="btnSim" class="ok">⏱ Simulacro (20)</button>
+      <button id="btnFail" class="warn">Solo falladas</button>
+      <button id="btnAll" class="sec" style="display:none;">Ver todo</button>
+      <button id="btnReset" class="sec">Reiniciar</button>
     </div>
     <div class="stats" id="statsBar">Cargando banco real...</div>
+    <div class="pager" id="pagerTop"></div>
     <div id="list"></div>
+    <div class="pager" id="pagerBot"></div>
   </div>
   <script>
   (function(){
     const KEY = 'uni_real_tracker_v1';
-    let all = [];
+    const PER_PAGE = 25;
+    let all = [], mode = 'all', simSet = [], page = 1, timerId = null, secLeft = 0;
     let tracker = {};
     try { tracker = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch(_) {}
     const saveT = () => { try { localStorage.setItem(KEY, JSON.stringify(tracker)); } catch(_) {} };
+    const qidOf = (it) => `${it.proceso}_${it.area}_${it.num}_${it.enunciado.slice(0,24).replace(/\W+/g,'')}`;
 
-    function renderStats(shown){
-      let ok = 0, bad = 0;
-      const porArea = {};
-      Object.values(tracker).forEach(v => {
-        if (v.ok) ok++; else bad++;
-        if (!porArea[v.area]) porArea[v.area] = {ok:0, bad:0};
-        if (v.ok) porArea[v.area].ok++; else porArea[v.area].bad++;
-      });
-      const tot = ok + bad;
-      const pct = tot ? ((100 * ok / tot).toFixed(1) + '%') : '0%';
-      const weak = Object.entries(porArea).map(([a, s]) => ({a, r: s.ok / (s.ok + s.bad), t: s.ok + s.bad}))
-        .sort((x,y) => x.r - y.r).slice(0, 2).map(x => `${x.a}: ${Math.round(x.r*100)}% (${x.t})`).join(' | ');
-      document.getElementById('statsBar').innerHTML =
-        `<span><strong>Mostrando:</strong> ${shown} / ${all.length} preguntas reales</span>` +
-        `<span><strong>Respondidas:</strong> ${tot} | <span style="color:#34d399;">✔ ${ok}</span> | <span style="color:#f87171;">✘ ${bad}</span> (${pct})</span>` +
-        `<span><strong>Área más débil:</strong> ${weak || 'Sin datos aún'}</span>`;
-    }
+    function fmtTime(s){ const m=Math.floor(s/60), r=s%60; return `${String(m).padStart(2,'0')}:${String(r).padStart(2,'0')}`; }
+    function stopTimer(){ if(timerId){ clearInterval(timerId); timerId=null; } }
 
-    function render(){
+    function getFiltered(){
+      if(mode === 'sim') return simSet;
       const fa = document.getElementById('fArea').value;
       const fp = document.getElementById('fProc').value;
       const q = (document.getElementById('fBus').value || '').toLowerCase().trim();
-      const filt = all.filter(x => (!fa || x.area === fa) && (!fp || x.proceso === fp) && (!q || x.enunciado.toLowerCase().includes(q)));
+      return all.filter(x => {
+        if(mode === 'fail'){
+          const tr = tracker[qidOf(x)];
+          if(!tr || tr.ok) return false;
+        }
+        return (!fa || x.area === fa) && (!fp || x.proceso === fp) && (!q || x.enunciado.toLowerCase().includes(q));
+      });
+    }
+
+    function renderStats(shown){
+      let ok=0, bad=0; const porArea={};
+      Object.values(tracker).forEach(v => {
+        if(v.ok) ok++; else bad++;
+        if(!porArea[v.area]) porArea[v.area]={ok:0,bad:0};
+        if(v.ok) porArea[v.area].ok++; else porArea[v.area].bad++;
+      });
+      const tot=ok+bad, pct=tot ? ((100*ok/tot).toFixed(1)+'%') : '0%';
+      const weak=Object.entries(porArea).map(([a,s])=>({a,r:s.ok/(s.ok+s.bad),t:s.ok+s.bad}))
+        .sort((x,y)=>x.r-y.r).slice(0,2).map(x=>`${x.a}: ${Math.round(x.r*100)}% (${x.t})`).join(' | ');
+      const tHtml = mode==='sim' ? ` | <span class="timer">⏱ ${fmtTime(secLeft)}</span>` : '';
+      document.getElementById('statsBar').innerHTML =
+        `<span><strong>Mostrando:</strong> ${shown} preguntas${tHtml}</span>` +
+        `<span><strong>Progreso:</strong> ${tot} resp. | <span style="color:#34d399;">✔ ${ok}</span> | <span style="color:#f87171;">✘ ${bad}</span> (${pct})</span>` +
+        `<span><strong>Área más débil:</strong> ${weak || 'Sin datos aún'}</span>`;
+    }
+
+    function renderPager(totalPages){
+      const html = totalPages > 1
+        ? `<button class="sec" data-p="${page-1}" ${page<=1?'disabled':''}>← Anterior</button>` +
+          `<span style="font-size:0.88rem;color:#cbd5e1;">Página <strong>${page}</strong> de <strong>${totalPages}</strong></span>` +
+          `<button class="sec" data-p="${page+1}" ${page>=totalPages?'disabled':''}>Siguiente →</button>`
+        : '';
+      ['pagerTop','pagerBot'].forEach(id => {
+        const el = document.getElementById(id);
+        el.innerHTML = html;
+        el.querySelectorAll('button[data-p]').forEach(b => b.addEventListener('click', () => {
+          const np = parseInt(b.dataset.p, 10);
+          if(np >= 1 && np <= totalPages){ page = np; render(); window.scrollTo({top:0,behavior:'smooth'}); }
+        }));
+      });
+    }
+
+    function render(){
+      const filt = getFiltered();
+      const totalPages = Math.max(1, Math.ceil(filt.length / PER_PAGE));
+      if(page > totalPages) page = totalPages;
+      const slice = filt.slice((page-1)*PER_PAGE, page*PER_PAGE);
       renderStats(filt.length);
+      renderPager(totalPages);
+      document.getElementById('btnAll').style.display = mode==='all' ? 'none' : 'inline-block';
       const box = document.getElementById('list');
-      box.innerHTML = filt.slice(0, 100).map((it, idx) => {
-        const qid = it.proceso + '_' + it.area + '_' + it.num + '_' + idx;
+      if(!slice.length){
+        box.innerHTML = '<div class="card">No hay preguntas que coincidan con este filtro.</div>';
+        return;
+      }
+      box.innerHTML = slice.map(it => {
+        const qid = qidOf(it);
         const prev = tracker[qid];
-        const opts = Object.entries(it.opciones || {}).map(([k, v]) => {
-          let cls = 'opt';
-          if (prev) {
-            if (k === it.clave) cls += ' ok';
-            else if (k === prev.sel && !prev.ok) cls += ' bad';
-          }
+        const opts = Object.entries(it.opciones || {}).map(([k,v]) => {
+          let cls='opt';
+          if(prev){ if(k===it.clave) cls+=' ok'; else if(k===prev.sel && !prev.ok) cls+=' bad'; }
           return `<button class="${cls}" data-qid="${qid}" data-area="${it.area}" data-clave="${it.clave}" data-sel="${k}"><strong>${k})</strong> ${v}</button>`;
         }).join('');
+        const solTxt = (it.solucion && it.solucion.length >= 20) ? it.solucion : 'Esta pregunta solo incluye clave oficial en el PDF fuente (sin desarrollo adicional).';
         return `<div class="card">
           <div class="meta"><span><strong>${it.proceso}</strong> · ${it.area} · P${it.num || '?'}</span><span>${it.fuente_pdf}</span></div>
           <div class="en">${it.enunciado}</div>
           <div>${opts}</div>
-          <button class="sec" style="margin-top:8px;" onclick="const s=this.nextElementSibling;s.style.display=s.style.display==='block'?'none':'block';">Ver clave y solución</button>
-          <div class="sol" style="display:${prev?'block':'none'}"><strong>Clave oficial: ${it.clave}</strong><br>${it.solucion || 'Sin texto de solución adicional.'}</div>
+          <button class="sec" style="margin-top:8px;" onclick="const s=this.nextElementSibling;s.style.display=s.style.display==='block'?'none':'block';">Ver clave y explicación oficial</button>
+          <div class="sol" style="display:${prev?'block':'none'}"><strong>Clave oficial: ${it.clave}</strong><br>${solTxt}</div>
         </div>`;
-      }).join('') + (filt.length > 100 ? `<p style="color:#94a3b8;text-align:center;">Mostrando primeras 100 de ${filt.length}. Usa los filtros para acotar.</p>` : '');
-      box.querySelectorAll('button.opt').forEach(btn => {
-        btn.addEventListener('click', () => {
-          const sel = btn.dataset.sel, clave = btn.dataset.clave;
-          tracker[btn.dataset.qid] = {sel, ok: sel === clave, area: btn.dataset.area};
-          saveT();
-          render();
-        });
-      });
+      }).join('');
+      box.querySelectorAll('button.opt').forEach(btn => btn.addEventListener('click', () => {
+        tracker[btn.dataset.qid] = {sel: btn.dataset.sel, ok: btn.dataset.sel === btn.dataset.clave, area: btn.dataset.area};
+        saveT(); render();
+      }));
     }
 
-    fetch('data/banco_real_uni.json?v=20261214_v2')
+    fetch('data/banco_real_uni.json?v=20261214_v3')
       .then(r => r.json())
       .then(d => {
         all = d.preguntas || [];
         const selP = document.getElementById('fProc');
         Array.from(new Set(all.map(x => x.proceso))).sort().forEach(p => {
-          const o = document.createElement('option'); o.value = p; o.textContent = p; selP.appendChild(o);
+          const o = document.createElement('option'); o.value=p; o.textContent=p; selP.appendChild(o);
         });
-        ['fArea','fProc'].forEach(id => document.getElementById(id).addEventListener('change', render));
-        document.getElementById('fBus').addEventListener('input', render);
-        document.getElementById('btnResetStats').addEventListener('click', () => {
-          if (confirm('¿Reiniciar tu historial local de aciertos y errores?')) {
-            tracker = {}; saveT(); render();
-          }
+        ['fArea','fProc'].forEach(id => document.getElementById(id).addEventListener('change', () => { mode='all'; stopTimer(); page=1; render(); }));
+        document.getElementById('fBus').addEventListener('input', () => { mode='all'; stopTimer(); page=1; render(); });
+        document.getElementById('btnSim').addEventListener('click', () => {
+          const pool = all.slice();
+          for(let i=pool.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [pool[i],pool[j]]=[pool[j],pool[i]]; }
+          simSet = pool.slice(0, 20); mode='sim'; page=1; secLeft=30*60;
+          stopTimer();
+          timerId = setInterval(() => { if(secLeft>0) secLeft--; else stopTimer(); renderStats(simSet.length); }, 1000);
+          render();
+        });
+        document.getElementById('btnFail').addEventListener('click', () => { stopTimer(); mode='fail'; page=1; render(); });
+        document.getElementById('btnAll').addEventListener('click', () => { stopTimer(); mode='all'; page=1; render(); });
+        document.getElementById('btnReset').addEventListener('click', () => {
+          if(confirm('¿Reiniciar tu progreso local de aciertos y errores?')){ tracker={}; saveT(); render(); }
         });
         render();
       })
-      .catch(() => { document.getElementById('statsBar').textContent = 'Error cargando data/banco_real_uni.json'; });
+      .catch(() => { document.getElementById('statsBar').textContent='Error cargando banco_real_uni.json'; });
   })();
   </script>
 </body>

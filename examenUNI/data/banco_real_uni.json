@@ -2,11 +2,11 @@
   "meta": {
     "fuente": "Trilce Solucionarios Oficiales UNI (2011-2019)",
     "total_extraidas": 1279,
-    "total_unicas": 1276,
-    "con_solucion": 1198,
+    "total_unicas": 1253,
+    "con_solucion": 1177,
     "por_area": {
-      "APTITUD_HUMANIDADES": 713,
-      "FISICA_QUIMICA": 300,
+      "APTITUD_HUMANIDADES": 691,
+      "FISICA_QUIMICA": 299,
       "MATEMATICA": 263
     },
     "por_proceso": {
@@ -18,7 +18,8 @@
       "UNI_2017-II": 166,
       "UNI_2018-I": 158,
       "UNI_2019-I": 160
-    }
+    },
+    "filtradas_cortas_lt40": 23
   },
   "preguntas": [
     {
@@ -180,22 +181,6 @@
       },
       "clave": "A",
       "solucion": "Actualidad nacional En los últimos años han aumentado los riesgos de cáncer a la piel debido a la exposición a la radiación ultravioleta, la cual afecta principalmente la piel y los sentidos como la vista. Esta radiación agrupada en tres tipos: Ultravioleta cercano (UVA, UVB, UBC), ultravioleta lejano (FUV, VUV), ultravioleta extremo (EUV, XUV), genera mayores daños en cielos despejados que en cielos nublados. En la actualidad se deben tomar precauciones al estar expuesto de manera indirecta a los rayos ultravioletas, debido a la abundancia de superficies reflectoras tales como acero, concreto, vidrio y agua."
-    },
-    {
-      "proceso": "UNI_2013-I",
-      "area": "APTITUD_HUMANIDADES",
-      "num": "12",
-      "fuente_pdf": "19_solucionario-uni-2013-i-aptitud-academica-y-cultura-general.pdf",
-      "enunciado": "Indique la relación correcta.",
-      "opciones": {
-        "A": "Alan Wagner : Poder Judicial",
-        "B": "Juan Jiménez : Diplomacia Peruana",
-        "C": "Víctor Isla : Poder Legislativo",
-        "D": "Enrique Mendoza : Poder Ejecutivo",
-        "E": "Magdalena Chu : ONPE www.trilce.edu.pe Examen UNI 2013 – I"
-      },
-      "clave": "C",
-      "solucion": "ARIO – Aptitud académica y cultura general 6 PROHIBIDA SU VENTA Resolución 12 Actualidad Nacional Analizando cada alternativa: A) (Falso) Alan Wagner es el agente del Estado Peruano en el proceso que se desarrolla ante la CIJ. B) (Falso) Juan Jiménez ejerce actual- mente la Presidencia del Consejo de Ministros. C) (Verdadero) Víctor Isla es el presidente del Congreso de la República, cargo que ocupa desde julio del 2012 hasta julio de este año. D) (Falso) Enrique Mendoza es el recién electo Presidente del Poder Judicial, función que desempeñará por los próximos dos años. E) (Falso) Magdalena Chu dejó la jefatura de la ONPE a Mariano Cucho, elegido por el CNM."
     },
     {
       "proceso": "UNI_2013-I",
@@ -660,22 +645,6 @@
       },
       "clave": "E",
       "solucion": "Geografía política del Perú I (organización territorial) El manejo del territorio conlleva a la correcta planificación, organización y administración del espacio geográfico. Dentro del conocimiento humano hay múltiples carreras profesionales que tienen como objetivo fundamental el manejo territorial. Dentro de ellas podemos mencionar: − − Arquitectura − − Ingeniería ambiental − − Ingeniería civil"
-    },
-    {
-      "proceso": "UNI_2013-I",
-      "area": "APTITUD_HUMANIDADES",
-      "num": "43",
-      "fuente_pdf": "19_solucionario-uni-2013-i-aptitud-academica-y-cultura-general.pdf",
-      "enunciado": "El río más largo del mundo es el:",
-      "opciones": {
-        "A": "Volga",
-        "B": "Yang Tse Kiang",
-        "C": "Mississippi",
-        "D": "Amazonas",
-        "E": "Nilo www.trilce.edu.pe Examen UNI 2013 – I"
-      },
-      "clave": "D",
-      "solucion": "ARIO – Aptitud académica y cultura general 18 PROHIBIDA SU VENTA Resolución 43 Regiones hidrográficas del Perú El río Amazonas posee una longitud de 7062 km desde su origen en la quebrada de Apacheta, nevado de Quehuisha, en la cordillera del Chila (Arequipa). Nace en territorio peruano, denominándose con diferentes nombres: Carhuasanta, Monigote, Challamayo, Apurímac, Ene, Tambo, Ucayali, y al confluir con el Marañón, Amazonas. Sigue su recorrido por la frontera con Colombia y continua por territorio brasileño, desembocando en el océano Atlántico."
     },
     {
       "proceso": "UNI_2013-I",
@@ -1284,22 +1253,6 @@
       },
       "clave": "B",
       "solucion": "Comprensión de lectura Pregunta de sentido contextual. En el texto se sostiene que “el olfato humano es bastante primitivo y elemental en comparación con el de algunos animales”. La desventaja del olfato del hombre con respecto al de los animales es ostensible; por ello, la"
-    },
-    {
-      "proceso": "UNI_2013-I",
-      "area": "APTITUD_HUMANIDADES",
-      "num": "89",
-      "fuente_pdf": "19_solucionario-uni-2013-i-aptitud-academica-y-cultura-general.pdf",
-      "enunciado": "Enojo y mala voluntad contra uno.",
-      "opciones": {
-        "A": "Exasperación",
-        "B": "Aturdimiento",
-        "C": "Pendencia",
-        "D": "Arrebato",
-        "E": "Ojeriza CENTRAL: 6198–100 Examen UNI 2013 – I 41 PROHIBIDA SU VENTA"
-      },
-      "clave": "E",
-      "solucion": "ARIO – Aptitud académica y cultura general Resolución 89 Definiciones La definición de ojeriza es “enojo y mala voluntad contra alguien”. Como se aprecia, el enunciado de la pregunta es casi literal."
     },
     {
       "proceso": "UNI_2013-I",
@@ -3208,22 +3161,6 @@
     {
       "proceso": "UNI_2013-II",
       "area": "APTITUD_HUMANIDADES",
-      "num": "34",
-      "fuente_pdf": "22_solucionario-uni-2013-ii-cultura-general-y-aptitud-academica.pdf",
-      "enunciado": "We are for Luis. When he , we’ll leave.",
-      "opciones": {
-        "A": "wait – will arrive",
-        "B": "waiting – is arrived",
-        "C": "waiting – arrives",
-        "D": "waiting – arrived",
-        "E": "waited – arrive"
-      },
-      "clave": "C",
-      "solucion": "Present continuous / First conditional The first sentence is a continuous one, it shows an action that is already in progress, (wait+ing) waiting. The second sentence that follows is a first conditional sentence, its form is simple present+will, the sentence in blank then, needs a simple present form: arrives."
-    },
-    {
-      "proceso": "UNI_2013-II",
-      "area": "APTITUD_HUMANIDADES",
       "num": "35",
       "fuente_pdf": "22_solucionario-uni-2013-ii-cultura-general-y-aptitud-academica.pdf",
       "enunciado": "Ana: that man? Betty: That’s the man was driving the car.",
@@ -3492,22 +3429,6 @@
       },
       "clave": "B",
       "solucion": "Conteo de figuras Del gráfico se tiene: 1 1 2 2 3 3 4 5 Altura= x 2 3 4 6 = , Base= x 2 5 6 15 = , Total de cuadriláteros= 15×6= 90"
-    },
-    {
-      "proceso": "UNI_2013-II",
-      "area": "APTITUD_HUMANIDADES",
-      "num": "54",
-      "fuente_pdf": "22_solucionario-uni-2013-ii-cultura-general-y-aptitud-academica.pdf",
-      "enunciado": "¿Cuántos semicírculos hay en la figura?",
-      "opciones": {
-        "A": "12",
-        "B": "16",
-        "C": "20",
-        "D": "24",
-        "E": "28"
-      },
-      "clave": "D",
-      "solucion": "Conteo de figuras Analizando: A B Se deduce que por cada diámetro hay 6 semicírculos. www.trilce.edu.pe Examen UNI 2013 – II SOLUCIONARIO – Ciencias sociales, cultura general y aptitud académica 24 PROHIBIDA SU VENTA Luego: A B C E G H D F • Hay 4 diámetros AB; CD; EF; GH • Total de semicírculos Total= 4x6=24"
     },
     {
       "proceso": "UNI_2013-II",
@@ -3800,22 +3721,6 @@
     {
       "proceso": "UNI_2013-II",
       "area": "APTITUD_HUMANIDADES",
-      "num": "77",
-      "fuente_pdf": "22_solucionario-uni-2013-ii-cultura-general-y-aptitud-academica.pdf",
-      "enunciado": "Saltar de alegría, alborozarse.",
-      "opciones": {
-        "A": "Exultar",
-        "B": "Gritar",
-        "C": "Festejar",
-        "D": "Ensalzar",
-        "E": "Celebrar www.trilce.edu.pe Examen UNI 2013 – II"
-      },
-      "clave": "A",
-      "solucion": "ARIO – Ciencias sociales, cultura general y aptitud académica 34 PROHIBIDA SU VENTA Resolución 77 Definiciones Atendiendo a las partes de una definición, tenemos. • Género próximo: alegrarse • Diferencia específica: saltando, alborozarse"
-    },
-    {
-      "proceso": "UNI_2013-II",
-      "area": "APTITUD_HUMANIDADES",
       "num": "81",
       "fuente_pdf": "22_solucionario-uni-2013-ii-cultura-general-y-aptitud-academica.pdf",
       "enunciado": "La gente tiene la sensación de que los políticos son muy hábiles para lanzar frases bonitas ante el destape de casos de corrupción.",
@@ -4100,22 +4005,6 @@
       },
       "clave": "E",
       "solucion": "Coherencia y cohesión textual − − Las oraciones (II) y (IV) presentan el tema general. − − A partir de la oración (I) se propone la opinión de Habermas sobre el tema general. − − Las oraciones (V) y (III) amplían la opinión de Habermas."
-    },
-    {
-      "proceso": "UNI_2013-II",
-      "area": "APTITUD_HUMANIDADES",
-      "num": "99",
-      "fuente_pdf": "22_solucionario-uni-2013-ii-cultura-general-y-aptitud-academica.pdf",
-      "enunciado": "Según el texto, un modelo",
-      "opciones": {
-        "A": "debe contener todos los elementos del objeto que se estudia.",
-        "B": "es una copia fiel para observar algún objeto del mundo real.",
-        "C": "es una representación arbitraria del objeto de investigación.",
-        "D": "no es un prototipo para llevar a cabo investigaciones ahora.",
-        "E": "permite al investigador observar solo fenómenos atmosféricos. CENTRAL: 6198–100 43 PROHIBIDA SU VENTA Examen UNI 2013 – II"
-      },
-      "clave": "C",
-      "solucion": "ARIO – Ciencias sociales, cultura general y aptitud académica Resolución 99 Comprensión de lectura Pregunta de afirmación expuesta. En el texto se dice que una teoría debe describir observaciones sobre la base de un “modelo” que contiene elementos arbitrarios; por lo tanto, un modelo es una representación arbitraria del objeto de investigación."
     },
     {
       "proceso": "UNI_2013-II",
@@ -5704,22 +5593,6 @@
     {
       "proceso": "UNI_2016-I",
       "area": "APTITUD_HUMANIDADES",
-      "num": "36",
-      "fuente_pdf": "25_uni-2016-i-cultura-general-y-humanidades.pdf",
-      "enunciado": "De la lectura se infiere que",
-      "opciones": {
-        "A": "la directora era representante de Coca- Cola.",
-        "B": "Cameron sabía las consecuencias de su acto.",
-        "C": "los alumnos asumían con agrado el concurso.",
-        "D": "la directora tenía un carácter autoritario y vertical.",
-        "E": "el colegio Greenbriar ganó los 500 dólares."
-      },
-      "clave": "C",
-      "solucion": "Comprensión de lectura En el texto se afirma que el colegio de secundaria Greenbriar se tomó el certamen organizado por Coca-Cola muy en serio, tanto así que designó el día oficial de la bebida y los alumnos acudieron con polos con el logo de Coca-Cola; además, se tomaron fotografías y se informaron de todas las “bondades” de la gaseosa. Todo esto nos permite inferir que aceptaron gustosos el concurso, excepto Mike Cameron."
-    },
-    {
-      "proceso": "UNI_2016-I",
-      "area": "APTITUD_HUMANIDADES",
       "num": "37",
       "fuente_pdf": "25_uni-2016-i-cultura-general-y-humanidades.pdf",
       "enunciado": "De la lectura del texto se infiere que los blogueros actuales",
@@ -5732,22 +5605,6 @@
       },
       "clave": "A",
       "solucion": "Compresión de lectura La lectura informa, en su segundo párrafo, que el área de asesoría social en Internet que está creciendo más rápido es netiqueta, es decir, aquella que es manejada por la nueva generación de la etiqueta. Por estos detalles se infiere que estos blogueros tienen bastante acogida en redes como You Tube y Facebook."
-    },
-    {
-      "proceso": "UNI_2016-I",
-      "area": "APTITUD_HUMANIDADES",
-      "num": "38",
-      "fuente_pdf": "25_uni-2016-i-cultura-general-y-humanidades.pdf",
-      "enunciado": "¿Qué se infiere del texto?",
-      "opciones": {
-        "A": "El pueblo griego conocía lo indeterminado.",
-        "B": "Aristóteles, máximo representante griego, conocía el infinito.",
-        "C": "Parménides, asiduo investigador, estudiaba la perfección.",
-        "D": "El pueblo griego amaba la estructura y forma armónica.",
-        "E": "Para el pueblo griego, el universo era infinito y deforme."
-      },
-      "clave": "D",
-      "solucion": "Compresión de lectura La lectura sostiene que el pueblo griego siempre le tuvo horror a lo indeterminado e informe. De esto se desprende que ellos preferían lo determinado y simétrico, es decir, la estructura y la forma armónica."
     },
     {
       "proceso": "UNI_2016-I",
@@ -6084,22 +5941,6 @@
       },
       "clave": "C",
       "solucion": "Axiología Característica del valor La axiología es una disciplina filosófica que problematiza sobre los juicios de valor y su naturaleza, siendo una de las características del valor el tener polaridad, es decir, los valores se presentan en pares de significación opuesta (todo valor tiene su contravalor); a lo bello se opone lo feo, a lo trágico lo cómico, en este sentido, de acuerdo a la pregunta, si una persona considera que un programa es excelente y el otro pésimo, se hace referencia a la característica del valor de ser polárico."
-    },
-    {
-      "proceso": "UNI_2016-I",
-      "area": "APTITUD_HUMANIDADES",
-      "num": "64",
-      "fuente_pdf": "25_uni-2016-i-cultura-general-y-humanidades.pdf",
-      "enunciado": "La creatividad innovadora",
-      "opciones": {
-        "A": "actúa con un propósito, posee mayor contenido informativo.",
-        "B": "se apoya en las actividades libres y espontáneas.",
-        "C": "refleja una comprensión profunda del campo problemático.",
-        "D": "es el nivel de mayor complejidad y plantea nuevos parámetros.",
-        "E": "logra inventos por el desarrollo de una gran flexibilidad."
-      },
-      "clave": "C",
-      "solucion": "Procesos cognitivos Imaginación y creatividad La pregunta se refiere a la teoría de Irving Taylor; el autor reconoce cinco niveles de creatividad. 1. Creatividad expresiva: es propia de los niños, no es original pero si espontánea. 2. Creatividad productiva: se usan técnicas creativas, como mayor control emocional y de la libertad. 3. Creatividad inventiva: se parte de antiguos conocimientos, los cuales son reelaborados. 4. Creatividad innovadora: requiere una comprensión profunda de los problemas para poder innovar. 5. Creatividad emergente: propia de los genios; se parte de los conocimientos previos, se los abstrae y reorganiza dándoles una presentación sintética innovadora."
     },
     {
       "proceso": "UNI_2016-I",
@@ -8888,22 +8729,6 @@
     {
       "proceso": "UNI_2016-II",
       "area": "APTITUD_HUMANIDADES",
-      "num": "57",
-      "fuente_pdf": "29_uni-2016-ii-aptitud-academica.pdf",
-      "enunciado": "Los operarios construyeron un edificio.",
-      "opciones": {
-        "A": "derruyeron",
-        "B": "diseñaron",
-        "C": "levantaron",
-        "D": "cimentaron",
-        "E": "trabajaron"
-      },
-      "clave": "A",
-      "solucion": "Antonimia contextual “Derribar, destruir, arruinar un edificio” es uno de los significados de “derruir”, lo cual contradice la idea de construir un edificio."
-    },
-    {
-      "proceso": "UNI_2016-II",
-      "area": "APTITUD_HUMANIDADES",
       "num": "58",
       "fuente_pdf": "29_uni-2016-ii-aptitud-academica.pdf",
       "enunciado": "La información del libro fue tan escasa que preferimos conversar con los autores.",
@@ -9172,22 +8997,6 @@
       },
       "clave": "A",
       "solucion": "ARIO Examen UNI 2016 – II Aptitud Académica y Humanidades Prohibida su venta www.trilce.edu.pe 36 Resolución 77 Gnoseología Tipos de conocimiento Para Kant, toda idea a priori es aquella que, en su formulación o estructuración, se halla al margen de la experiencia, de aquí que redunde sobre sí misma, y como no posee referencia empírica no genera un incremento significativo del conocimiento."
-    },
-    {
-      "proceso": "UNI_2016-II",
-      "area": "APTITUD_HUMANIDADES",
-      "num": "78",
-      "fuente_pdf": "29_uni-2016-ii-aptitud-academica.pdf",
-      "enunciado": "Es una proposición atómica.",
-      "opciones": {
-        "A": "La salud es un bien preciado y valioso.",
-        "B": "Mí hermano no estudia Ingeniería.",
-        "C": "Juan y María son esposos.",
-        "D": "Pienso, luego existo.",
-        "E": "El examen es sencillo si estudias."
-      },
-      "clave": "C",
-      "solucion": "Lógica proposicional Proposiciones atómicas Las proposiciones son enunciados aseverativos (afirman o niegan) con valor veritativo (pueden ser verdaderos o falsos). Contienen información. Dependiendo de la cantidad de informaciones pueden ser simples (con una sola información y siempre afirmativas) o compuestas (con dos o más informaciones, pudiendo ser negativas). A su vez las proposiciones simples o atómicas pueden ser predicativas o relacionales. La proposición: “Juan y María son esposos” es un ejemplo de simple relacional o atómica."
     },
     {
       "proceso": "UNI_2016-II",
@@ -9492,22 +9301,6 @@
       },
       "clave": "A",
       "solucion": "Preposiciones for / during They went to Mexico for a month during the summer. And they really loved it! La preposición for indica o establece un periodo de tiempo: por un mes, por una semana, por un año, etc. During establece el intervalo de tiempo: “durante”."
-    },
-    {
-      "proceso": "UNI_2016-II",
-      "area": "APTITUD_HUMANIDADES",
-      "num": "98",
-      "fuente_pdf": "29_uni-2016-ii-aptitud-academica.pdf",
-      "enunciado": "lt was _______ Johnny finally gave up.",
-      "opciones": {
-        "A": "such difficult that",
-        "B": "so difficult that",
-        "C": "so a difficult test that",
-        "D": "so test difficult that",
-        "E": "difficult such"
-      },
-      "clave": "B",
-      "solucion": "Conectores so - that It was so (difficult) that conector Johnny finally gave up. El conector so (difficult) that adjective en esta oración establece la razón o motivo por la cual se produjo una determinada acción o consecuencia. Siempre se ubica un adjetivo calificativo entre el conector."
     },
     {
       "proceso": "UNI_2016-II",
@@ -11608,22 +11401,6 @@
     {
       "proceso": "UNI_2017-I",
       "area": "APTITUD_HUMANIDADES",
-      "num": "70",
-      "fuente_pdf": "32_solucionario-uni-2017-i-aptitud-academica-humanidades.pdf",
-      "enunciado": "Del texto se desprende que",
-      "opciones": {
-        "A": "la radiación no llegó más allá de 30 km del centro del accidente.",
-        "B": "en el sarcófago vivirán 90 000 personas afectadas con radiación.",
-        "C": "jamás se volverá a emplear la energía nuclear en Chernobyl.",
-        "D": "el sarcófago fue llevado a Chernobyl en varios vagones de tren.",
-        "E": "la energía nuclear de Chernobyl sigue siendo un gran peligro."
-      },
-      "clave": "E",
-      "solucion": "Comprensión de textos El texto da a conocer que se ha tenido que delinear una zona de exclusión con un radio de 30 kilómetros; del mismo modo, se informa que se ha tenido que levantar un “sarcófago” donde funcionaban los reactores. Estos dos indicios nos lleva a pensar que la energía nuclear de Chernobyl aún es un peligro latente."
-    },
-    {
-      "proceso": "UNI_2017-I",
-      "area": "APTITUD_HUMANIDADES",
       "num": "71",
       "fuente_pdf": "32_solucionario-uni-2017-i-aptitud-academica-humanidades.pdf",
       "enunciado": "De la lectura del texto, podemos sostener que la adicción",
@@ -11860,22 +11637,6 @@
       },
       "clave": "B",
       "solucion": "Filosofía temática La epistemología es la disciplina filosófica que reflexiona y problematiza críticamente sobre la ciencia. Sobre lo qué es, qué características tiene, cuáles son las condiciones que permiten su desarrollo. También se le conoce como teoría de la ciencia."
-    },
-    {
-      "proceso": "UNI_2017-I",
-      "area": "APTITUD_HUMANIDADES",
-      "num": "86",
-      "fuente_pdf": "32_solucionario-uni-2017-i-aptitud-academica-humanidades.pdf",
-      "enunciado": "Se define acción moral como:",
-      "opciones": {
-        "A": "Toda acción ejecutada de acuerdo a ley.",
-        "B": "Toda acción que implica responsabilidad de los agentes que la realizan.",
-        "C": "Toda acción de reconocer y aceptar las consecuencias de un acto realizado.",
-        "D": "Toda acción realizada por seres humanos de forma consciente y voluntaria.",
-        "E": "Toda acción de ejecutar una norma moral sin estar obligado a hacerlo."
-      },
-      "clave": "E",
-      "solucion": "ARIO Aptitud Académica y Humanidades Examen UNI 2017 – I Prohibida su venta www.trilce.edu.pe 37 Resolución 86 Ética La acción moral es el cumplimiento de la norma moral realizada con conciencia y de forma libre; es decir, sabiendo lo que se hace y sin estar obligado a hacerlo."
     },
     {
       "proceso": "UNI_2017-I",
@@ -13208,22 +12969,6 @@
     {
       "proceso": "UNI_2017-II",
       "area": "FISICA_QUIMICA",
-      "num": "35",
-      "fuente_pdf": "34_uni-2017-ii-fisica-quimica.pdf",
-      "enunciado": "¿Cuál es el ion mal nombrado?",
-      "opciones": {
-        "A": "SO32− sulfito",
-        "B": "MnO4− manganato",
-        "C": "Cr2O72− dicromato",
-        "D": "O2− óxido",
-        "E": "NO3− nitrato"
-      },
-      "clave": "B",
-      "solucion": "ARIO Física – Química Examen UNI 2017 – II www.trilce.edu.pe Prohibida su venta 16 Resolución 35 Nomenclatura Nomenclatura de iones monoatómicos y poliatómicos SO3 2− sulfito MnO4 − permanganato Cr2O7 2− dicromato O2− óxido NO3 − nitrato"
-    },
-    {
-      "proceso": "UNI_2017-II",
-      "area": "FISICA_QUIMICA",
       "num": "36",
       "fuente_pdf": "34_uni-2017-ii-fisica-quimica.pdf",
       "enunciado": "Determine el volumen total (L) de los gases, medidos a 1 atm y 1000 °C, producidos como resultado de la detonación de 14,25 mL de nitroglicerina, según la siguiente reacción: 4C3H5N3O9(,) → 12CO2(g) + 6N2(g) + O2(g) + 10H2O(g) Masas atómicas: H = 1; C = 12; N = 14; O = 16 Densidad de la nitroglicerina (g/cm3)=1,592 Constante universal de los gases: , R mol K atm L 0 082 =",
@@ -14280,22 +14025,6 @@
     {
       "proceso": "UNI_2017-II",
       "area": "APTITUD_HUMANIDADES",
-      "num": "69",
-      "fuente_pdf": "35_uni-2017-ii-humanidades.pdf",
-      "enunciado": "El tema central del texto es",
-      "opciones": {
-        "A": "la supercomputación como herramienta fundamental para la investigación en bioquímica y biología molecular.",
-        "B": "los grandes ordenadores construidos para situarse en la frontera de la computación de altas prestaciones.",
-        "C": "el análisis de las ingentes cantidades generadas de datos estructurales en la SOLUCIONARIO Aptitud Académica y Humanidades Examen UNI 2017 – II www.trilce.edu.pe Prohibida su venta 20 biología molecular.",
-        "D": "la incorporación de las diferentes tecnologías como los circuitos integrados para utilizar en la biología molecular.",
-        "E": "la predicción del comportamiento de grandes biomoléculas y complejos moleculares mediante la informática."
-      },
-      "clave": "A",
-      "solucion": ""
-    },
-    {
-      "proceso": "UNI_2017-II",
-      "area": "APTITUD_HUMANIDADES",
       "num": "70",
       "fuente_pdf": "35_uni-2017-ii-humanidades.pdf",
       "enunciado": "Según el contexto, precise el sentido del término inexorable.",
@@ -14371,22 +14100,6 @@
         "E": "organizar el conocimiento."
       },
       "clave": "B",
-      "solucion": ""
-    },
-    {
-      "proceso": "UNI_2017-II",
-      "area": "APTITUD_HUMANIDADES",
-      "num": "75",
-      "fuente_pdf": "35_uni-2017-ii-humanidades.pdf",
-      "enunciado": "¿Cuál es el tema central del texto?",
-      "opciones": {
-        "A": "La total sumisión de Max Planck frente al régimen nazi.",
-        "B": "La irreductibilidad de la compleja figura de Max Planck.",
-        "C": "La volubilidad política del científico alemán Max Planck.",
-        "D": "El temple de Max Planck para enfrentar SOLUCIONARIO Aptitud Académica y Humanidades Examen UNI 2017 – II www.trilce.edu.pe Prohibida su venta 22 al régimen nazi.",
-        "E": "Los rasgos alentadores del temperamento de Max Planck."
-      },
-      "clave": "A",
       "solucion": ""
     },
     {
@@ -14644,22 +14357,6 @@
       },
       "clave": "E",
       "solucion": ""
-    },
-    {
-      "proceso": "UNI_2017-II",
-      "area": "APTITUD_HUMANIDADES",
-      "num": "92",
-      "fuente_pdf": "35_uni-2017-ii-humanidades.pdf",
-      "enunciado": "I don’t like dogs. I am ___________.",
-      "opciones": {
-        "A": "agraid of be bite",
-        "B": "agraid of being bite",
-        "C": "afraid of been bitten",
-        "D": "afraid of be bitten",
-        "E": "afraid of being bitten"
-      },
-      "clave": "E",
-      "solucion": "ARIO Aptitud Académica y Humanidades Examen UNI 2017 – II www.trilce.edu.pe Prohibida su venta 26"
     },
     {
       "proceso": "UNI_2017-II",
@@ -16344,22 +16041,6 @@
     {
       "proceso": "UNI_2018-I",
       "area": "APTITUD_HUMANIDADES",
-      "num": "73",
-      "fuente_pdf": "37_examen-2018-uni-i-solucionario-aptitudes-humanidades.pdf",
-      "enunciado": "El tema central del texto trata sobre",
-      "opciones": {
-        "A": "la difusión del derecho a la migración a países subdesarrollados.",
-        "B": "la migración como recurso para cubrir la mano de obra faltante.",
-        "C": "los requisitos que imponen los países receptores de migrantes.",
-        "D": "el aspecto étnico para prohibir el ingreso de migrantes a un país.",
-        "E": "las medidas de los Estados para controlar los flujos migratorios."
-      },
-      "clave": "E",
-      "solucion": "Comprensión de lectura Interrogante de generalidad En el texto se desarrolla el tema de las políticas migratorias que implementaron los Estados para regular la migración y las medidas que tomaron."
-    },
-    {
-      "proceso": "UNI_2018-I",
-      "area": "APTITUD_HUMANIDADES",
       "num": "75",
       "fuente_pdf": "37_examen-2018-uni-i-solucionario-aptitudes-humanidades.pdf",
       "enunciado": "Se deduce del texto que sin políticas migratorias, los Estados receptores",
@@ -16552,22 +16233,6 @@
     {
       "proceso": "UNI_2018-I",
       "area": "APTITUD_HUMANIDADES",
-      "num": "89",
-      "fuente_pdf": "37_examen-2018-uni-i-solucionario-aptitudes-humanidades.pdf",
-      "enunciado": "Antes de la guerra con Chile:",
-      "opciones": {
-        "A": "El Perú limitaba al sur con Chile, y Bolivia al sur con Chile.",
-        "B": "El Perú limitaba al sur con Chile, y Bolivia al sur con Argentina.",
-        "C": "El Perú limitaba al sur con Bolivia, y Bolivia al sur con Chile.",
-        "D": "El Perú limitaba al sur con Bolivia; Chile, al norte con Argentina.",
-        "E": "Chile limitaba al norte con Argentina y Bolivia, al oeste con el Perú."
-      },
-      "clave": "A",
-      "solucion": "Guerra del Salitre Antecedentes Antes de la guerra del Salitre (1879-1883), el Perú limitaba por el norte con Ecuador y Colombia, al este con el Imperio del Brasil y al sur con Bolivia. SOLUCIONARIO Aptitud Académica y Humanidades Examen UNI 2018 – I Prohibida su venta www.trilce.edu.pe 35"
-    },
-    {
-      "proceso": "UNI_2018-I",
-      "area": "APTITUD_HUMANIDADES",
       "num": "90",
       "fuente_pdf": "37_examen-2018-uni-i-solucionario-aptitudes-humanidades.pdf",
       "enunciado": "Indique cuál es la alternativa que hace referencia a un presidente de gobierno democrático y a un presidente de gobierno autoritario en el Perú.",
@@ -16676,22 +16341,6 @@
       },
       "clave": "D",
       "solucion": "Relaciones internacionales Cumbre de las Américas La VIII Cumbre de las Américas se celebrará en Lima los días 13 y 14 de abril. Días atrás, el Gobierno venezolano respondió a la invitación extendida por el Perú confirmando la presencia del presidente Nicolás Maduro, quien asistirá “para defender la soberanía de nuestra América Latina y Caribeña”, según Jorge Arreaza, canciller de Venezuela."
-    },
-    {
-      "proceso": "UNI_2018-I",
-      "area": "APTITUD_HUMANIDADES",
-      "num": "97",
-      "fuente_pdf": "37_examen-2018-uni-i-solucionario-aptitudes-humanidades.pdf",
-      "enunciado": "En Ecuador, el referéndum resolvió que",
-      "opciones": {
-        "A": "se permite la reelección indefinida.",
-        "B": "se permite la reelección hasta en tres oportunidades.",
-        "C": "se suprime la reelección indefinida.",
-        "D": "se suprime la elección directa del presidente.",
-        "E": "el presidente es elegido por el Congreso."
-      },
-      "clave": "C",
-      "solucion": "Actualidad latinoamericana Ecuador El presidente de Ecuador, Lenín Moreno, anunció que de inmediato se dará paso a las reformas legales y constitucionales, tras los resultados del referéndum desarrollado el presente año, donde se ha suprimido la reelección indefinida, lo que garantiza el principio de alternabilidad."
     },
     {
       "proceso": "UNI_2018-I",
@@ -18340,22 +17989,6 @@
       },
       "clave": "E",
       "solucion": "Definiciones En la premisa se señala la atenuación o mitigación de penas y disgustos. Por ende, corresponde el término paliar."
-    },
-    {
-      "proceso": "UNI_2019-I",
-      "area": "APTITUD_HUMANIDADES",
-      "num": "37",
-      "fuente_pdf": "40_examen-2019-uni-i-solucionario-aptitudes-humanidades.pdf",
-      "enunciado": "HETERÓCLITO : IRREGULAR ::",
-      "opciones": {
-        "A": "disidente : conformista",
-        "B": "enervado : violento",
-        "C": "dispar : desigual",
-        "D": "diverso : homogéneo",
-        "E": "acelerado : frenético"
-      },
-      "clave": "C",
-      "solucion": "Analogías El par base plantea la relación analógica de sinonimia, por lo que el par análogo debe ser dispar : desigual."
     },
     {
       "proceso": "UNI_2019-I",
