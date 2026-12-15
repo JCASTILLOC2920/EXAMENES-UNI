@@ -44,7 +44,7 @@
         <a href="../examenIEN/index.html">Simulador IEN</a>
       </nav>
       <h1>Banco Real Oficial UNI — Modo Ultraligero con Explicaciones</h1>
-      <p class="sub"><strong>1253 preguntas reales únicas</strong> (1177 con resolución oficial paso a paso de Trilce, <strong>1183 KB</strong>). Funciona 100% autónomo en la web sin depender de servidor local.</p>
+      <p class="sub"><strong>1253 preguntas reales únicas</strong> (1253 con explicación paso a paso (1177 Trilce + 76 KRYPTON), <strong>1183 KB</strong>). Funciona 100% autónomo en la web sin depender de servidor local.</p>
     </div>
   </header>
   <div class="wrap">
@@ -148,13 +148,14 @@
           if(prev){ if(k===it.clave) cls+=' ok'; else if(k===prev.sel && !prev.ok) cls+=' bad'; }
           return `<button class="${cls}" data-qid="${qid}" data-area="${it.area}" data-clave="${it.clave}" data-sel="${k}"><strong>${k})</strong> ${v}</button>`;
         }).join('');
-        const solTxt = (it.solucion && it.solucion.length >= 20) ? it.solucion : 'Esta pregunta solo incluye clave oficial en el PDF fuente (sin desarrollo adicional).';
+        const badge = it.origen_solucion === 'IA_KRYPTON_VERIFICADA' ? ' <span style="color:#fbbf24;font-size:0.75rem;">[Explicación IA verificada vs clave]</span>' : ' <span style="color:#34d399;font-size:0.75rem;">[Trilce Oficial]</span>';
+        const solTxt = (it.solucion && it.solucion.length >= 20) ? formatSol(it.solucion) : 'Esta pregunta solo incluye clave oficial en el PDF fuente.';
         return `<div class="card">
           <div class="meta"><span><strong>${it.proceso}</strong> · ${it.area} · P${it.num || '?'}</span><span>${it.fuente_pdf}</span></div>
           <div class="en">${it.enunciado}</div>
           <div>${opts}</div>
-          <button class="sec" style="margin-top:8px;" onclick="const s=this.nextElementSibling;s.style.display=s.style.display==='block'?'none':'block';">Ver clave y explicación oficial</button>
-          <div class="sol" style="display:${prev?'block':'none'}"><strong>Clave oficial: ${it.clave}</strong><br>${solTxt}</div>
+          <button class="sec" style="margin-top:8px;" onclick="const s=this.nextElementSibling;s.style.display=s.style.display==='block'?'none':'block';">Ver clave y explicación</button>
+          <div class="sol" style="display:${prev?'block':'none'}"><strong>Clave oficial: ${it.clave}</strong>${badge}<br>${solTxt}</div>
         </div>`;
       }).join('');
       box.querySelectorAll('button.opt').forEach(btn => btn.addEventListener('click', () => {
@@ -163,10 +164,22 @@
       }));
     }
 
-    fetch('data/banco_real_uni.json?v=20261214_v3')
-      .then(r => r.json())
-      .then(d => {
-        all = d.preguntas || [];
+
+    function formatSol(s){
+      let t = String(s || '').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+      t = t.replace(/\s*(Se tiene:|Piden:|Por lo tanto:|Luego:|Entonces:|Rpta\.?)/g, '<br><strong>$1</strong>');
+      t = t.replace(/\s*(\.{3,}\s*\(\d+\))/g, ' $1<br>');
+      t = t.replace(/(?:^|\s)(\d+[\)\.])\s+/g, '<br><strong>$1</strong> ');
+      t = t.replace(/\s*(∴)/g, '<br>$1 ');
+      return t.replace(/^<br>/, '');
+    }
+    Promise.all([
+      fetch('data/banco_matematica.json?v=20261214_v4').then(r=>r.json()),
+      fetch('data/banco_fisica_quimica.json?v=20261214_v4').then(r=>r.json()),
+      fetch('data/banco_aptitud_humanidades.json?v=20261214_v4').then(r=>r.json())
+    ])
+      .then(arr => {
+        all = arr.flatMap(x => x.preguntas || []);
         const selP = document.getElementById('fProc');
         Array.from(new Set(all.map(x => x.proceso))).sort().forEach(p => {
           const o = document.createElement('option'); o.value=p; o.textContent=p; selP.appendChild(o);
