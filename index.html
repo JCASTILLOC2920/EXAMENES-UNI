@@ -1207,8 +1207,8 @@ En la UNI, antes de operar números complejos, fíjate en las alternativas: much
 <section id="areas-temario-uni" style="max-width:1200px;margin:36px auto;padding:22px;background:#0f172a;border:1px solid #334155;border-radius:14px;color:#e2e8f0;font-family:system-ui,-apple-system,sans-serif;">
   <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px;">
     <div>
-      <h2 style="margin:0;color:#38bdf8;font-size:1.35rem;">Áreas y Temas de Alta Recurrencia — Examen de Admisión UNI</h2>
-      <p style="margin:4px 0 0;color:#fde68a;font-size:0.9rem;"><strong>Aviso de auditoría:</strong> Estructura de 9 materias y 169 ejes temáticos basada en el esquema UNI (180 preguntas en 3 días). Los porcentajes mostrados en <code>MATRIZ_RECURRENCIA_EXACTA_UNI_2026.json</code> son <strong>referenciales/sintéticos</strong> (no provienen de conteo directo de PDFs oficiales); úsalos solo como guía de temario.</p>
+      <h2 style="margin:0;color:#38bdf8;font-size:1.35rem;">Áreas y Temas — Estadística Real de Solucionarios UNI (2011–2019)</h2>
+      <p style="margin:4px 0 0;color:#94a3b8;font-size:0.88rem;">Calculado sobre <strong style="color:#34d399;">33/36 PDFs reales legibles</strong> de Trilce (<code>MATRIZ_RECURRENCIA_REAL_UNI.json</code>): 10/12 Matemática, 11/12 Física-Química, 12/12 Aptitud-Humanidades (3 PDFs de 2012 escaneados pendientes de OCR). Estimadores: <strong>frecuencia empírica k/n</strong>, <strong>probabilidad ponderada por recencia (&lambda;=0.15)</strong> e <strong>IC Wilson 95%</strong>.</p>
     </div>
     <div style="display:flex;gap:8px;flex-wrap:wrap;">
       <select id="uniFiltroMateria" style="padding:8px 12px;border-radius:8px;border:1px solid #475569;background:#1e293b;color:#f8fafc;">
@@ -1217,16 +1217,17 @@ En la UNI, antes de operar números complejos, fíjate en las alternativas: much
       <input id="uniBuscarTema" type="search" placeholder="Buscar tema o teorema..." style="padding:8px 12px;border-radius:8px;border:1px solid #475569;background:#1e293b;color:#f8fafc;min-width:210px;" />
     </div>
   </div>
-  <div id="uniMatrizResumen" style="margin-bottom:10px;font-size:0.85rem;color:#cbd5e1;">Cargando matriz de áreas y recurrencia...</div>
+  <div id="uniMatrizResumen" style="margin-bottom:10px;font-size:0.85rem;color:#cbd5e1;">Cargando estadística real...</div>
   <div style="overflow-x:auto;max-height:460px;overflow-y:auto;border:1px solid #334155;border-radius:10px;">
-    <table style="width:100%;border-collapse:collapse;font-size:0.86rem;">
+    <table style="width:100%;border-collapse:collapse;font-size:0.85rem;">
       <thead style="position:sticky;top:0;background:#1e293b;color:#38bdf8;">
         <tr>
           <th style="text-align:left;padding:10px;border-bottom:1px solid #334155;">Materia / Área</th>
           <th style="text-align:left;padding:10px;border-bottom:1px solid #334155;">Tema</th>
-          <th style="text-align:center;padding:10px;border-bottom:1px solid #334155;">Frecuencia</th>
-          <th style="text-align:center;padding:10px;border-bottom:1px solid #334155;">Prob. 2026</th>
-          <th style="text-align:left;padding:10px;border-bottom:1px solid #334155;">Teorema / Enfoque clave</th>
+          <th style="text-align:center;padding:10px;border-bottom:1px solid #334155;">Conteo real (k/n)</th>
+          <th style="text-align:center;padding:10px;border-bottom:1px solid #334155;">Prob. Recencia</th>
+          <th style="text-align:center;padding:10px;border-bottom:1px solid #334155;">IC Wilson 95%</th>
+          <th style="text-align:left;padding:10px;border-bottom:1px solid #334155;">Teorema clave</th>
         </tr>
       </thead>
       <tbody id="uniMatrizBody"></tbody>
@@ -1244,22 +1245,23 @@ En la UNI, antes de operar números complejos, fíjate en las alternativas: much
   function render(){
     const mat = sel.value;
     const q = (inp.value || '').toLowerCase().trim();
-    const filt = datos.filter(x => (!mat || x.Materia === mat) && (!q || ((x.Tema||'') + ' ' + (x.Materia||'') + ' ' + (x['Área']||'') + ' ' + (x.Teorema_Rector_Ineludible||'')).toLowerCase().includes(q)));
-    res.textContent = 'Mostrando ' + filt.length + ' de ' + datos.length + ' temas.';
+    const filt = datos.filter(x => (!mat || x.Materia === mat) && (!q || ((x.Tema||'') + ' ' + (x.Materia||'') + ' ' + (x.Area||'') + ' ' + (x.Teorema_Rector||'')).toLowerCase().includes(q)));
+    res.textContent = 'Mostrando ' + filt.length + ' de ' + datos.length + ' temas (medidos sobre 33 PDFs reales legibles 2011–2019).';
     body.innerHTML = filt.map(x => (
       '<tr style="border-bottom:1px solid #1e293b;">' +
-      '<td style="padding:8px 10px;"><strong>' + (x.Materia||'') + '</strong><br><span style="color:#94a3b8;font-size:0.78rem;">' + (x['Área']||'') + '</span></td>' +
-      '<td style="padding:8px 10px;">' + (x.Tema||'') + '<br><span style="color:#38bdf8;font-size:0.76rem;">' + (x.Prioridad_Estudio||'') + '</span></td>' +
-      '<td style="text-align:center;padding:8px 10px;">' + (x.Frecuencia_Histórica_Pct||'-') + '</td>' +
-      '<td style="text-align:center;padding:8px 10px;color:#34d399;font-weight:700;">' + (x.Probabilidad_Admision_2026_Pct||'-') + '</td>' +
-      '<td style="padding:8px 10px;color:#cbd5e1;">' + (x.Teorema_Rector_Ineludible||'') + '</td>' +
+      '<td style="padding:8px 10px;"><strong>' + (x.Materia||'') + '</strong><br><span style="color:#94a3b8;font-size:0.76rem;">' + (x.Area||'') + '</span></td>' +
+      '<td style="padding:8px 10px;">' + (x.Tema||'') + '</td>' +
+      '<td style="text-align:center;padding:8px 10px;"><strong>' + x.Apariciones_Reales + '/' + x.Total_PDFs_Area_Legibles + '</strong><br><span style="color:#94a3b8;font-size:0.75rem;">' + (x.Frecuencia_Empirica_Pct||'-') + '</span></td>' +
+      '<td style="text-align:center;padding:8px 10px;color:#34d399;font-weight:700;">' + (x.Prob_Recencia_Pct||'-') + '<br><span style="color:#94a3b8;font-weight:400;font-size:0.73rem;">Laplace: ' + (x.Prob_Laplace_Pct||'-') + '</span></td>' +
+      '<td style="text-align:center;padding:8px 10px;color:#fbbf24;font-size:0.8rem;">' + (x.IC_Wilson_95||'-') + '</td>' +
+      '<td style="padding:8px 10px;color:#cbd5e1;">' + (x.Teorema_Rector||'') + '</td>' +
       '</tr>'
     )).join('');
   }
-  fetch('PROYECTO_UNI_ADMISION_IA/03_MATRICES_FRECUENCIA_Y_TEMAS/MATRIZ_RECURRENCIA_EXACTA_UNI_2026.json')
+  fetch('MATRIZ_RECURRENCIA_REAL_UNI.json?v=20261214_real')
     .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
-    .then(arr => {
-      datos = Array.isArray(arr) ? arr : [];
+    .then(obj => {
+      datos = Array.isArray(obj) ? obj : (obj.temas || []);
       Array.from(new Set(datos.map(x => x.Materia).filter(Boolean))).sort().forEach(m => {
         const o = document.createElement('option'); o.value = m; o.textContent = m; sel.appendChild(o);
       });
@@ -1267,7 +1269,7 @@ En la UNI, antes de operar números complejos, fíjate en las alternativas: much
       inp.addEventListener('input', render);
       render();
     })
-    .catch(() => { res.textContent = 'No se pudo cargar la matriz de recurrencia en este entorno.'; });
+    .catch(() => { res.textContent = 'No se pudo cargar MATRIZ_RECURRENCIA_REAL_UNI.json.'; });
 })();
 </script>
 <script src='cortana_krypton_uni.js'></script></body>

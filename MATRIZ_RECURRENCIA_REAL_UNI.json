@@ -1,0 +1,2849 @@
+{
+  "metodo": "Conteo real por subtema especifico en PDFs legibles de su propia area + suavizado Laplace (Beta(1,1)) + ponderacion exponencial por recencia (lambda=0.15) + intervalo Wilson 95%.",
+  "total_pdfs_descargados": 36,
+  "total_pdfs_legibles": 33,
+  "pdfs_escaneados_pendientes_ocr": 3,
+  "cobertura_por_area": {
+    "APTITUD_HUMANIDADES": {
+      "total": 12,
+      "legibles": 12
+    },
+    "FISICA_QUIMICA": {
+      "total": 12,
+      "legibles": 11
+    },
+    "MATEMATICA": {
+      "total": 12,
+      "legibles": 10
+    }
+  },
+  "anios_cubiertos": [
+    2011,
+    2012,
+    2013,
+    2016,
+    2017,
+    2018,
+    2019
+  ],
+  "temas": [
+    {
+      "Materia": "Geometría",
+      "Area": "MATEMATICA",
+      "Tema": "Áreas de Regiones Sombreadas y Círculo Inscrito",
+      "Keywords": [
+        "areas",
+        "regiones",
+        "sombreadas",
+        "circulo",
+        "inscrito"
+      ],
+      "Apariciones_Reales": 10,
+      "Total_PDFs_Area_Legibles": 10,
+      "Frecuencia_Empirica_Pct": "100.0%",
+      "Prob_Laplace_Pct": "91.7%",
+      "Prob_Recencia_Pct": "92.9%",
+      "IC_Wilson_95": "[72.2%, 100.0%]",
+      "Teorema_Rector": "Diferencia de áreas y traslación de regiones simétricas"
+    },
+    {
+      "Materia": "Geometría",
+      "Area": "MATEMATICA",
+      "Tema": "Esfera: Superficie y Volumen",
+      "Keywords": [
+        "superficie",
+        "volumen"
+      ],
+      "Apariciones_Reales": 10,
+      "Total_PDFs_Area_Legibles": 10,
+      "Frecuencia_Empirica_Pct": "100.0%",
+      "Prob_Laplace_Pct": "91.7%",
+      "Prob_Recencia_Pct": "92.9%",
+      "IC_Wilson_95": "[72.2%, 100.0%]",
+      "Teorema_Rector": "Volumen V = (4/3).pi.R^3 y Área superficial A = 4.pi.R^2"
+    },
+    {
+      "Materia": "Trigonometría",
+      "Area": "MATEMATICA",
+      "Tema": "Identidades de Arcos Compuestos: Suma y Diferencia de Ángulos",
+      "Keywords": [
+        "suma",
+        "diferencia",
+        "angulos"
+      ],
+      "Apariciones_Reales": 10,
+      "Total_PDFs_Area_Legibles": 10,
+      "Frecuencia_Empirica_Pct": "100.0%",
+      "Prob_Laplace_Pct": "91.7%",
+      "Prob_Recencia_Pct": "92.9%",
+      "IC_Wilson_95": "[72.2%, 100.0%]",
+      "Teorema_Rector": "sen(x+/-y) = sen x cos y +/- cos x sen y ; tan(x+y) = (tan x + tan y)/(1 - tan x tan y)"
+    },
+    {
+      "Materia": "Álgebra",
+      "Area": "MATEMATICA",
+      "Tema": "Funciones Reales: Dominio Máximo de una Función Irracional",
+      "Keywords": [
+        "dominio",
+        "maximo",
+        "funcion",
+        "irracional"
+      ],
+      "Apariciones_Reales": 10,
+      "Total_PDFs_Area_Legibles": 10,
+      "Frecuencia_Empirica_Pct": "100.0%",
+      "Prob_Laplace_Pct": "91.7%",
+      "Prob_Recencia_Pct": "92.9%",
+      "IC_Wilson_95": "[72.2%, 100.0%]",
+      "Teorema_Rector": "Radicando de índice par >= 0 y denominador != 0"
+    },
+    {
+      "Materia": "Física",
+      "Area": "FISICA_QUIMICA",
+      "Tema": "Estática: Segunda Condición de Equilibrio y Torque",
+      "Keywords": [
+        "equilibrio",
+        "torque"
+      ],
+      "Apariciones_Reales": 10,
+      "Total_PDFs_Area_Legibles": 11,
+      "Frecuencia_Empirica_Pct": "90.9%",
+      "Prob_Laplace_Pct": "84.6%",
+      "Prob_Recencia_Pct": "88.5%",
+      "IC_Wilson_95": "[62.3%, 98.4%]",
+      "Teorema_Rector": "Sigma tau_O = 0 (Torque neto respecto a cualquier punto O es cero)"
+    },
+    {
+      "Materia": "Física",
+      "Area": "FISICA_QUIMICA",
+      "Tema": "Trabajo y Potencia Mecánica",
+      "Keywords": [
+        "trabajo",
+        "potencia",
+        "mecanica"
+      ],
+      "Apariciones_Reales": 10,
+      "Total_PDFs_Area_Legibles": 11,
+      "Frecuencia_Empirica_Pct": "90.9%",
+      "Prob_Laplace_Pct": "84.6%",
+      "Prob_Recencia_Pct": "88.5%",
+      "IC_Wilson_95": "[62.3%, 98.4%]",
+      "Teorema_Rector": "W = F . d . cos(theta) y Potencia P = W / t = F . v"
+    },
+    {
+      "Materia": "Física",
+      "Area": "FISICA_QUIMICA",
+      "Tema": "Magnetismo: Fuerza Magnética sobre una Carga en Movimiento",
+      "Keywords": [
+        "fuerza",
+        "magnetica",
+        "sobre",
+        "carga",
+        "movimiento"
+      ],
+      "Apariciones_Reales": 10,
+      "Total_PDFs_Area_Legibles": 11,
+      "Frecuencia_Empirica_Pct": "90.9%",
+      "Prob_Laplace_Pct": "84.6%",
+      "Prob_Recencia_Pct": "88.5%",
+      "IC_Wilson_95": "[62.3%, 98.4%]",
+      "Teorema_Rector": "F_B = q . v . B . sen(theta). Regla de la mano derecha"
+    },
+    {
+      "Materia": "Física",
+      "Area": "FISICA_QUIMICA",
+      "Tema": "Ondas Mecánicas y Acústica: Ecuación Fundamental de Onda",
+      "Keywords": [
+        "ecuacion",
+        "fundamental",
+        "onda"
+      ],
+      "Apariciones_Reales": 10,
+      "Total_PDFs_Area_Legibles": 11,
+      "Frecuencia_Empirica_Pct": "90.9%",
+      "Prob_Laplace_Pct": "84.6%",
+      "Prob_Recencia_Pct": "88.5%",
+      "IC_Wilson_95": "[62.3%, 98.4%]",
+      "Teorema_Rector": "v = lambda . f = lambda / T. En cuerdas: v = sqrt(Tension / mu)"
+    },
+    {
+      "Materia": "Química",
+      "Area": "FISICA_QUIMICA",
+      "Tema": "Mezcla de Gases: Presión Parcial y Fracción Molar (Ley de Dalton)",
+      "Keywords": [
+        "presion",
+        "parcial",
+        "fraccion",
+        "molar",
+        "dalton"
+      ],
+      "Apariciones_Reales": 10,
+      "Total_PDFs_Area_Legibles": 11,
+      "Frecuencia_Empirica_Pct": "90.9%",
+      "Prob_Laplace_Pct": "84.6%",
+      "Prob_Recencia_Pct": "88.5%",
+      "IC_Wilson_95": "[62.3%, 98.4%]",
+      "Teorema_Rector": "P_i = X_i . P_total con fracc. molar X_i = n_i / n_total. Sumatoria X_i = 1"
+    },
+    {
+      "Materia": "Química",
+      "Area": "FISICA_QUIMICA",
+      "Tema": "Nomenclatura Química Inorgánica y Estados de Oxidación",
+      "Keywords": [
+        "nomenclatura",
+        "quimica",
+        "inorganica",
+        "estados",
+        "oxidacion"
+      ],
+      "Apariciones_Reales": 10,
+      "Total_PDFs_Area_Legibles": 11,
+      "Frecuencia_Empirica_Pct": "90.9%",
+      "Prob_Laplace_Pct": "84.6%",
+      "Prob_Recencia_Pct": "88.5%",
+      "IC_Wilson_95": "[62.3%, 98.4%]",
+      "Teorema_Rector": "La suma algebraica de los estados de oxidación en un ion poliatómico es igual a la carga neta del ion. El oxígeno actúa "
+    },
+    {
+      "Materia": "Química",
+      "Area": "FISICA_QUIMICA",
+      "Tema": "Reacciones Redox: Balanceo por Método del Cambio en el Número de Oxidación",
+      "Keywords": [
+        "balanceo",
+        "cambio",
+        "numero",
+        "oxidacion"
+      ],
+      "Apariciones_Reales": 10,
+      "Total_PDFs_Area_Legibles": 11,
+      "Frecuencia_Empirica_Pct": "90.9%",
+      "Prob_Laplace_Pct": "84.6%",
+      "Prob_Recencia_Pct": "88.5%",
+      "IC_Wilson_95": "[62.3%, 98.4%]",
+      "Teorema_Rector": "En el balance redox:"
+    },
+    {
+      "Materia": "Humanidades",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Historia Universal: Primera Guerra Mundial",
+      "Keywords": [
+        "guerra",
+        "mundial"
+      ],
+      "Apariciones_Reales": 10,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "83.3%",
+      "Prob_Laplace_Pct": "78.6%",
+      "Prob_Recencia_Pct": "84.5%",
+      "IC_Wilson_95": "[55.2%, 95.3%]",
+      "Teorema_Rector": "El 28 de junio de 1914, el nacionalista serbio Gavrilo Princip asesinó al heredero del Imperio Austro-Húngaro en Sarajev"
+    },
+    {
+      "Materia": "Humanidades",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Historia Universal: Guerra Fría",
+      "Keywords": [
+        "guerra",
+        "fria"
+      ],
+      "Apariciones_Reales": 10,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "83.3%",
+      "Prob_Laplace_Pct": "78.6%",
+      "Prob_Recencia_Pct": "84.5%",
+      "IC_Wilson_95": "[55.2%, 95.3%]",
+      "Teorema_Rector": "La OTAN se fundó en 1949 como bloque de seguridad colectiva frente al avance de la URSS; la respuesta soviética fue el P"
+    },
+    {
+      "Materia": "Humanidades",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Geografía del Perú: Las 8 Regiones Naturales",
+      "Keywords": [
+        "regiones",
+        "naturales"
+      ],
+      "Apariciones_Reales": 10,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "83.3%",
+      "Prob_Laplace_Pct": "78.6%",
+      "Prob_Recencia_Pct": "84.5%",
+      "IC_Wilson_95": "[55.2%, 95.3%]",
+      "Teorema_Rector": "Chala (0-500), Yunga (500-2300), Quechua (2300-3500), Suni (3500-4000), Puna (4000-4800), Janca (4800-6768)."
+    },
+    {
+      "Materia": "Humanidades",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Economía: Sector Externo y Tipo de Cambio",
+      "Keywords": [
+        "sector",
+        "externo",
+        "tipo",
+        "cambio"
+      ],
+      "Apariciones_Reales": 10,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "83.3%",
+      "Prob_Laplace_Pct": "78.6%",
+      "Prob_Recencia_Pct": "84.5%",
+      "IC_Wilson_95": "[55.2%, 95.3%]",
+      "Teorema_Rector": "Un dólar más caro hace que los productos nacionales sean más baratos para compradores extranjeros, mientras que encarece"
+    },
+    {
+      "Materia": "Razonamiento Matemático",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Problemas sobre Certezas",
+      "Keywords": [
+        "sobre",
+        "certezas"
+      ],
+      "Apariciones_Reales": 10,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "83.3%",
+      "Prob_Laplace_Pct": "78.6%",
+      "Prob_Recencia_Pct": "84.5%",
+      "IC_Wilson_95": "[55.2%, 95.3%]",
+      "Teorema_Rector": "En el peor de los casos, se extraen consecutivamente todas las bolas de los colores que NO se desean antes de extraer la"
+    },
+    {
+      "Materia": "Razonamiento Verbal",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Conectores Lógicos",
+      "Keywords": [
+        "conectores",
+        "logicos"
+      ],
+      "Apariciones_Reales": 10,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "83.3%",
+      "Prob_Laplace_Pct": "78.6%",
+      "Prob_Recencia_Pct": "84.5%",
+      "IC_Wilson_95": "[55.2%, 95.3%]",
+      "Teorema_Rector": "Se requiere un nexo de causa ('debido a que') seguido de uno de oposición o contraste mitigador ('pero')."
+    },
+    {
+      "Materia": "Razonamiento Verbal",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Inclusión de Enunciados",
+      "Keywords": [
+        "inclusion",
+        "enunciados"
+      ],
+      "Apariciones_Reales": 10,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "83.3%",
+      "Prob_Laplace_Pct": "78.6%",
+      "Prob_Recencia_Pct": "84.5%",
+      "IC_Wilson_95": "[55.2%, 95.3%]",
+      "Teorema_Rector": "El enunciado debe explicar el funcionamiento técnico de la ósmosis inversa mencionado en [II] que hace posible la consec"
+    },
+    {
+      "Materia": "Razonamiento Verbal",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Aptitud Verbal: Conectores",
+      "Keywords": [
+        "conectores"
+      ],
+      "Apariciones_Reales": 10,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "83.3%",
+      "Prob_Laplace_Pct": "78.6%",
+      "Prob_Recencia_Pct": "84.5%",
+      "IC_Wilson_95": "[55.2%, 95.3%]",
+      "Teorema_Rector": "Dominio de la norma estándar y análisis semántico-pragmático formal."
+    },
+    {
+      "Materia": "Razonamiento Verbal",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Aptitud Verbal: Oración Eliminada",
+      "Keywords": [
+        "oracion",
+        "eliminada"
+      ],
+      "Apariciones_Reales": 10,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "83.3%",
+      "Prob_Laplace_Pct": "78.6%",
+      "Prob_Recencia_Pct": "84.5%",
+      "IC_Wilson_95": "[55.2%, 95.3%]",
+      "Teorema_Rector": "Dominio de la norma estándar y análisis semántico-pragmático formal."
+    },
+    {
+      "Materia": "Razonamiento Verbal",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Aptitud Verbal: Término Excluido",
+      "Keywords": [
+        "termino",
+        "excluido"
+      ],
+      "Apariciones_Reales": 10,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "83.3%",
+      "Prob_Laplace_Pct": "78.6%",
+      "Prob_Recencia_Pct": "84.5%",
+      "IC_Wilson_95": "[55.2%, 95.3%]",
+      "Teorema_Rector": "Dominio de la norma estándar y análisis semántico-pragmático formal."
+    },
+    {
+      "Materia": "Razonamiento Verbal",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Aptitud Verbal: Sentido Conotativo",
+      "Keywords": [
+        "sentido",
+        "conotativo"
+      ],
+      "Apariciones_Reales": 10,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "83.3%",
+      "Prob_Laplace_Pct": "78.6%",
+      "Prob_Recencia_Pct": "84.5%",
+      "IC_Wilson_95": "[55.2%, 95.3%]",
+      "Teorema_Rector": "Dominio de la norma estándar y análisis semántico-pragmático formal."
+    },
+    {
+      "Materia": "Aritmética",
+      "Area": "MATEMATICA",
+      "Tema": "Máximo Común Divisor y Mínimo Común Múltiplo",
+      "Keywords": [
+        "maximo",
+        "comun",
+        "divisor",
+        "minimo",
+        "multiplo"
+      ],
+      "Apariciones_Reales": 9,
+      "Total_PDFs_Area_Legibles": 10,
+      "Frecuencia_Empirica_Pct": "90.0%",
+      "Prob_Laplace_Pct": "83.3%",
+      "Prob_Recencia_Pct": "88.6%",
+      "IC_Wilson_95": "[59.6%, 98.2%]",
+      "Teorema_Rector": "A x B = MCD(A, B) x MCM(A, B) y A = d.p, B = d.q con coprimos p,q"
+    },
+    {
+      "Materia": "Trigonometría",
+      "Area": "MATEMATICA",
+      "Tema": "Circunferencia Trigonométrica y Variación de Líneas Trigonométricas",
+      "Keywords": [
+        "circunferencia",
+        "trigonometrica",
+        "lineas",
+        "trigonometricas"
+      ],
+      "Apariciones_Reales": 9,
+      "Total_PDFs_Area_Legibles": 10,
+      "Frecuencia_Empirica_Pct": "90.0%",
+      "Prob_Laplace_Pct": "83.3%",
+      "Prob_Recencia_Pct": "88.6%",
+      "IC_Wilson_95": "[59.6%, 98.2%]",
+      "Teorema_Rector": "C.T. con R=1. Línea seno es vertical, coseno horizontal, tangente sobre eje tangente"
+    },
+    {
+      "Materia": "Trigonometría",
+      "Area": "MATEMATICA",
+      "Tema": "Razones Trigonométricas de Ángulos Agudos y Triángulos Notables",
+      "Keywords": [
+        "razones",
+        "trigonometricas",
+        "angulos",
+        "agudos",
+        "triangulos"
+      ],
+      "Apariciones_Reales": 9,
+      "Total_PDFs_Area_Legibles": 10,
+      "Frecuencia_Empirica_Pct": "90.0%",
+      "Prob_Laplace_Pct": "83.3%",
+      "Prob_Recencia_Pct": "88.6%",
+      "IC_Wilson_95": "[59.6%, 98.2%]",
+      "Teorema_Rector": "Valores notables: $\\sin(30^\\circ) = 1/2$, $\\cos(60^\\circ) = 1/2$, $\\tan(45^\\circ) = 1$."
+    },
+    {
+      "Materia": "Trigonometría",
+      "Area": "MATEMATICA",
+      "Tema": "Ecuaciones Trigonométricas Elementales",
+      "Keywords": [
+        "trigonometricas",
+        "elementales"
+      ],
+      "Apariciones_Reales": 9,
+      "Total_PDFs_Area_Legibles": 10,
+      "Frecuencia_Empirica_Pct": "90.0%",
+      "Prob_Laplace_Pct": "83.3%",
+      "Prob_Recencia_Pct": "88.6%",
+      "IC_Wilson_95": "[59.6%, 98.2%]",
+      "Teorema_Rector": "Despejamos la función elemental: $\\cos x = \\frac{\\sqrt{3}}{2}$. La menor solución positiva corresponde al valor principa"
+    },
+    {
+      "Materia": "Química",
+      "Area": "FISICA_QUIMICA",
+      "Tema": "Estado Gaseoso: Ecuación Universal de los Gases Ideales",
+      "Keywords": [
+        "ecuacion",
+        "universal",
+        "gases",
+        "ideales"
+      ],
+      "Apariciones_Reales": 9,
+      "Total_PDFs_Area_Legibles": 11,
+      "Frecuencia_Empirica_Pct": "81.8%",
+      "Prob_Laplace_Pct": "76.9%",
+      "Prob_Recencia_Pct": "84.4%",
+      "IC_Wilson_95": "[52.3%, 94.9%]",
+      "Teorema_Rector": "PV = nRT con R = 0.082 atm.L/(mol.K) o 62.4 mmHg.L/(mol.K)"
+    },
+    {
+      "Materia": "Geometría",
+      "Area": "MATEMATICA",
+      "Tema": "Relaciones Métricas en el Triángulo Rectángulo",
+      "Keywords": [
+        "metricas",
+        "triangulo",
+        "rectangulo"
+      ],
+      "Apariciones_Reales": 9,
+      "Total_PDFs_Area_Legibles": 10,
+      "Frecuencia_Empirica_Pct": "90.0%",
+      "Prob_Laplace_Pct": "83.3%",
+      "Prob_Recencia_Pct": "83.8%",
+      "IC_Wilson_95": "[59.6%, 98.2%]",
+      "Teorema_Rector": "h^2 = m.n ; a^2 = c.m ; b^2 = c.n ; a.b = c.h ; 1/h^2 = 1/a^2 + 1/b^2"
+    },
+    {
+      "Materia": "Geometría",
+      "Area": "MATEMATICA",
+      "Tema": "Geometría Analítica: Pendiente y Ecuación General de la Recta",
+      "Keywords": [
+        "pendiente",
+        "ecuacion",
+        "recta"
+      ],
+      "Apariciones_Reales": 9,
+      "Total_PDFs_Area_Legibles": 10,
+      "Frecuencia_Empirica_Pct": "90.0%",
+      "Prob_Laplace_Pct": "83.3%",
+      "Prob_Recencia_Pct": "83.8%",
+      "IC_Wilson_95": "[59.6%, 98.2%]",
+      "Teorema_Rector": "Pendiente m = (y2-y1)/(x2-x1). Rectas perpendiculares: m1 x m2 = -1"
+    },
+    {
+      "Materia": "Geometría",
+      "Area": "MATEMATICA",
+      "Tema": "Cono de Revolución y Área Lateral",
+      "Keywords": [
+        "cono",
+        "revolucion",
+        "area",
+        "lateral"
+      ],
+      "Apariciones_Reales": 9,
+      "Total_PDFs_Area_Legibles": 10,
+      "Frecuencia_Empirica_Pct": "90.0%",
+      "Prob_Laplace_Pct": "83.3%",
+      "Prob_Recencia_Pct": "83.8%",
+      "IC_Wilson_95": "[59.6%, 98.2%]",
+      "Teorema_Rector": "Volumen V = (1/3).pi.r^2.h, Generatriz g^2 = r^2 + h^2, A_L = pi.r.g"
+    },
+    {
+      "Materia": "Geometría",
+      "Area": "MATEMATICA",
+      "Tema": "Circunferencia y Teorema de Poncelet",
+      "Keywords": [
+        "circunferencia",
+        "teorema",
+        "poncelet"
+      ],
+      "Apariciones_Reales": 9,
+      "Total_PDFs_Area_Legibles": 10,
+      "Frecuencia_Empirica_Pct": "90.0%",
+      "Prob_Laplace_Pct": "83.3%",
+      "Prob_Recencia_Pct": "80.7%",
+      "IC_Wilson_95": "[59.6%, 98.2%]",
+      "Teorema_Rector": "Teorema de Poncelet: a + b = c + 2r (cateto + cateto = hipotenusa + 2.inradio)"
+    },
+    {
+      "Materia": "Humanidades",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Geografía Ambiental: Efecto Invernadero y Calentamiento Global",
+      "Keywords": [
+        "efecto",
+        "invernadero",
+        "calentamiento",
+        "global"
+      ],
+      "Apariciones_Reales": 9,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "75.0%",
+      "Prob_Laplace_Pct": "71.4%",
+      "Prob_Recencia_Pct": "80.6%",
+      "IC_Wilson_95": "[46.8%, 91.1%]",
+      "Teorema_Rector": "La quema masiva de combustibles fósiles ha elevado las concentraciones de $CO_2$ de 280 ppm a más de 420 ppm."
+    },
+    {
+      "Materia": "Razonamiento Matemático",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Razonamiento Inductivo",
+      "Keywords": [
+        "razonamiento",
+        "inductivo"
+      ],
+      "Apariciones_Reales": 9,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "75.0%",
+      "Prob_Laplace_Pct": "71.4%",
+      "Prob_Recencia_Pct": "80.6%",
+      "IC_Wilson_95": "[46.8%, 91.1%]",
+      "Teorema_Rector": "Método inductivo analizando casos particulares:"
+    },
+    {
+      "Materia": "Razonamiento Verbal",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Sinonimia Contextual",
+      "Keywords": [
+        "sinonimia",
+        "contextual"
+      ],
+      "Apariciones_Reales": 9,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "75.0%",
+      "Prob_Laplace_Pct": "71.4%",
+      "Prob_Recencia_Pct": "80.6%",
+      "IC_Wilson_95": "[46.8%, 91.1%]",
+      "Teorema_Rector": "El término minucioso denota detalle, rigurosidad y examen profundo, equivalente a exhaustivo."
+    },
+    {
+      "Materia": "Razonamiento Verbal",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Antonimia Contextual",
+      "Keywords": [
+        "antonimia",
+        "contextual"
+      ],
+      "Apariciones_Reales": 9,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "75.0%",
+      "Prob_Laplace_Pct": "71.4%",
+      "Prob_Recencia_Pct": "80.6%",
+      "IC_Wilson_95": "[46.8%, 91.1%]",
+      "Teorema_Rector": "Endeble significa débil o sin consistencia; su antónimo en el contexto argumentativo es sólido o contundente."
+    },
+    {
+      "Materia": "Razonamiento Verbal",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Analogías Verbales",
+      "Keywords": [
+        "analogias",
+        "verbales"
+      ],
+      "Apariciones_Reales": 9,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "75.0%",
+      "Prob_Laplace_Pct": "71.4%",
+      "Prob_Recencia_Pct": "80.6%",
+      "IC_Wilson_95": "[46.8%, 91.1%]",
+      "Teorema_Rector": "La fricción genera disipación térmica (calor) por rozamiento, análogamente a como una chispa puede originar un incendio."
+    },
+    {
+      "Materia": "Razonamiento Verbal",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Precisión Léxica",
+      "Keywords": [
+        "precision",
+        "lexica"
+      ],
+      "Apariciones_Reales": 9,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "75.0%",
+      "Prob_Laplace_Pct": "71.4%",
+      "Prob_Recencia_Pct": "80.6%",
+      "IC_Wilson_95": "[46.8%, 91.1%]",
+      "Teorema_Rector": "Los fallos jurídicos, resoluciones y veredictos se 'dictan' o 'emiten'."
+    },
+    {
+      "Materia": "Razonamiento Verbal",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Coherencia Textual: Plan de Redacción",
+      "Keywords": [
+        "plan",
+        "redaccion"
+      ],
+      "Apariciones_Reales": 9,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "75.0%",
+      "Prob_Laplace_Pct": "71.4%",
+      "Prob_Recencia_Pct": "80.6%",
+      "IC_Wilson_95": "[46.8%, 91.1%]",
+      "Teorema_Rector": "El método científico procede del problema a la hipótesis, luego a la contrastación empírica y finalmente a las conclusio"
+    },
+    {
+      "Materia": "Razonamiento Verbal",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Plan de Redacción",
+      "Keywords": [
+        "plan",
+        "redaccion"
+      ],
+      "Apariciones_Reales": 9,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "75.0%",
+      "Prob_Laplace_Pct": "71.4%",
+      "Prob_Recencia_Pct": "80.6%",
+      "IC_Wilson_95": "[46.8%, 91.1%]",
+      "Teorema_Rector": "Secuencia cronológica estricta: siglo XVII $\\to$ 1940s $\\to$ 1970s $\\to$ siglo XXI."
+    },
+    {
+      "Materia": "Razonamiento Verbal",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Aptitud Verbal: Antonimia",
+      "Keywords": [
+        "antonimia"
+      ],
+      "Apariciones_Reales": 9,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "75.0%",
+      "Prob_Laplace_Pct": "71.4%",
+      "Prob_Recencia_Pct": "80.6%",
+      "IC_Wilson_95": "[46.8%, 91.1%]",
+      "Teorema_Rector": "Dominio de la norma estándar y análisis semántico-pragmático formal."
+    },
+    {
+      "Materia": "Razonamiento Verbal",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Aptitud Verbal: Precisión Léxica",
+      "Keywords": [
+        "precision",
+        "lexica"
+      ],
+      "Apariciones_Reales": 9,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "75.0%",
+      "Prob_Laplace_Pct": "71.4%",
+      "Prob_Recencia_Pct": "80.6%",
+      "IC_Wilson_95": "[46.8%, 91.1%]",
+      "Teorema_Rector": "Dominio de la norma estándar y análisis semántico-pragmático formal."
+    },
+    {
+      "Materia": "Razonamiento Verbal",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Aptitud Verbal: Plan de Redacción",
+      "Keywords": [
+        "plan",
+        "redaccion"
+      ],
+      "Apariciones_Reales": 9,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "75.0%",
+      "Prob_Laplace_Pct": "71.4%",
+      "Prob_Recencia_Pct": "80.6%",
+      "IC_Wilson_95": "[46.8%, 91.1%]",
+      "Teorema_Rector": "Dominio de la norma estándar y análisis semántico-pragmático formal."
+    },
+    {
+      "Materia": "Razonamiento Verbal",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Aptitud Verbal: Comprensión Lectora",
+      "Keywords": [
+        "comprension",
+        "lectora"
+      ],
+      "Apariciones_Reales": 9,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "75.0%",
+      "Prob_Laplace_Pct": "71.4%",
+      "Prob_Recencia_Pct": "80.6%",
+      "IC_Wilson_95": "[46.8%, 91.1%]",
+      "Teorema_Rector": "Dominio de la norma estándar y análisis semántico-pragmático formal."
+    },
+    {
+      "Materia": "Química",
+      "Area": "FISICA_QUIMICA",
+      "Tema": "Cinética Química: Ley de Velocidad y Orden de Reacción",
+      "Keywords": [
+        "velocidad",
+        "orden",
+        "reaccion"
+      ],
+      "Apariciones_Reales": 9,
+      "Total_PDFs_Area_Legibles": 11,
+      "Frecuencia_Empirica_Pct": "81.8%",
+      "Prob_Laplace_Pct": "76.9%",
+      "Prob_Recencia_Pct": "76.8%",
+      "IC_Wilson_95": "[52.3%, 94.9%]",
+      "Teorema_Rector": "La ley de velocidad refleja la dependencia cinética respecto a las concentraciones. Al ser de segundo orden respecto a $"
+    },
+    {
+      "Materia": "Humanidades",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Historia del Perú: Tahuantinsuyo y Organización Económica",
+      "Keywords": [
+        "tahuantinsuyo",
+        "organizacion",
+        "economica"
+      ],
+      "Apariciones_Reales": 9,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "75.0%",
+      "Prob_Laplace_Pct": "71.4%",
+      "Prob_Recencia_Pct": "76.2%",
+      "IC_Wilson_95": "[46.8%, 91.1%]",
+      "Teorema_Rector": "El ayni era el trabajo recíproco intrafamiliar dentro del ayllu ('hoy por ti, mañana por mí'). La minca era trabajo comu"
+    },
+    {
+      "Materia": "Humanidades",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Filosofía: Gnoseología y Teoría del Conocimiento",
+      "Keywords": [
+        "gnoseologia",
+        "conocimiento"
+      ],
+      "Apariciones_Reales": 9,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "75.0%",
+      "Prob_Laplace_Pct": "71.4%",
+      "Prob_Recencia_Pct": "76.2%",
+      "IC_Wilson_95": "[46.8%, 91.1%]",
+      "Teorema_Rector": "El racionalismo sostiene la primacía de las ideas innatas y la deducción matemática frente a la falibilidad de los senti"
+    },
+    {
+      "Materia": "Humanidades",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Economía: Dinero e Inflación",
+      "Keywords": [
+        "dinero",
+        "inflacion"
+      ],
+      "Apariciones_Reales": 9,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "75.0%",
+      "Prob_Laplace_Pct": "71.4%",
+      "Prob_Recencia_Pct": "71.6%",
+      "IC_Wilson_95": "[46.8%, 91.1%]",
+      "Teorema_Rector": "Ecuación de Fisher: $P = \\frac{M \\cdot V}{Q}$. A corto plazo con $V$ y $Q$ estables, la inflación es un fenómeno estrict"
+    },
+    {
+      "Materia": "Trigonometría",
+      "Area": "MATEMATICA",
+      "Tema": "Funciones Trigonométricas Inversas y Propiedad de Conmutatividad",
+      "Keywords": [
+        "trigonometricas",
+        "inversas",
+        "propiedad",
+        "conmutatividad"
+      ],
+      "Apariciones_Reales": 8,
+      "Total_PDFs_Area_Legibles": 10,
+      "Frecuencia_Empirica_Pct": "80.0%",
+      "Prob_Laplace_Pct": "75.0%",
+      "Prob_Recencia_Pct": "82.8%",
+      "IC_Wilson_95": "[49.0%, 94.3%]",
+      "Teorema_Rector": "arcsen(x) + arccos(x) = pi/2 ; arctan(x) + arccot(x) = pi/2 para todo x admisible"
+    },
+    {
+      "Materia": "Álgebra",
+      "Area": "MATEMATICA",
+      "Tema": "Progresión Geométrica y Suma de Términos",
+      "Keywords": [
+        "progresion",
+        "geometrica",
+        "suma",
+        "terminos"
+      ],
+      "Apariciones_Reales": 8,
+      "Total_PDFs_Area_Legibles": 10,
+      "Frecuencia_Empirica_Pct": "80.0%",
+      "Prob_Laplace_Pct": "75.0%",
+      "Prob_Recencia_Pct": "82.8%",
+      "IC_Wilson_95": "[49.0%, 94.3%]",
+      "Teorema_Rector": "La suma de los $n$ primeros términos de una progresión geométrica con razón $q \\neq 1$ es $S_n = a_1 \\frac{q^n - 1}{q - "
+    },
+    {
+      "Materia": "Geometría",
+      "Area": "MATEMATICA",
+      "Tema": "Poliedros Regulares y Teorema de Euler",
+      "Keywords": [
+        "poliedros",
+        "regulares",
+        "teorema",
+        "euler"
+      ],
+      "Apariciones_Reales": 8,
+      "Total_PDFs_Area_Legibles": 10,
+      "Frecuencia_Empirica_Pct": "80.0%",
+      "Prob_Laplace_Pct": "75.0%",
+      "Prob_Recencia_Pct": "79.5%",
+      "IC_Wilson_95": "[49.0%, 94.3%]",
+      "Teorema_Rector": "Relación de Euler: Caras + Vértices = Aristas + 2 (C + V = A + 2)"
+    },
+    {
+      "Materia": "Razonamiento Verbal",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Información Eliminada / Inatingencia",
+      "Keywords": [
+        "informacion",
+        "eliminada",
+        "inatingencia"
+      ],
+      "Apariciones_Reales": 8,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "66.7%",
+      "Prob_Laplace_Pct": "64.3%",
+      "Prob_Recencia_Pct": "76.7%",
+      "IC_Wilson_95": "[39.1%, 86.2%]",
+      "Teorema_Rector": "Criterio de inatingencia o impertinencia: el enunciado V se desvía del tema central (superconductividad) para hablar del"
+    },
+    {
+      "Materia": "Razonamiento Verbal",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Información Eliminada / Redundancia",
+      "Keywords": [
+        "informacion",
+        "eliminada",
+        "redundancia"
+      ],
+      "Apariciones_Reales": 8,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "66.7%",
+      "Prob_Laplace_Pct": "64.3%",
+      "Prob_Recencia_Pct": "76.7%",
+      "IC_Wilson_95": "[39.1%, 86.2%]",
+      "Teorema_Rector": "Criterio de redundancia simple: el enunciado IV repite exactamente la misma información conceptual aportada en el enunci"
+    },
+    {
+      "Materia": "Química",
+      "Area": "FISICA_QUIMICA",
+      "Tema": "Electroquímica: Potencial Estándar de Celda Galvánica (Pila Daniell)",
+      "Keywords": [
+        "potencial",
+        "estandar",
+        "celda",
+        "galvanica",
+        "pila"
+      ],
+      "Apariciones_Reales": 8,
+      "Total_PDFs_Area_Legibles": 11,
+      "Frecuencia_Empirica_Pct": "72.7%",
+      "Prob_Laplace_Pct": "69.2%",
+      "Prob_Recencia_Pct": "75.8%",
+      "IC_Wilson_95": "[43.4%, 90.3%]",
+      "Teorema_Rector": "E°_celda = E°_cátodo(reducción) - E°_ánodo(reducción). Delta G° = -n F E°_celda"
+    },
+    {
+      "Materia": "Aritmética",
+      "Area": "MATEMATICA",
+      "Tema": "Teoría de Conjuntos y Cardinales",
+      "Keywords": [
+        "conjuntos",
+        "cardinales"
+      ],
+      "Apariciones_Reales": 8,
+      "Total_PDFs_Area_Legibles": 10,
+      "Frecuencia_Empirica_Pct": "80.0%",
+      "Prob_Laplace_Pct": "75.0%",
+      "Prob_Recencia_Pct": "74.9%",
+      "IC_Wilson_95": "[49.0%, 94.3%]",
+      "Teorema_Rector": "Principio de Inclusión-Exclusión: n(A U B) = n(A) + n(B) - n(A n B)"
+    },
+    {
+      "Materia": "Física",
+      "Area": "FISICA_QUIMICA",
+      "Tema": "Termodinámica: Primera Ley para un Gas Ideal",
+      "Keywords": [
+        "ideal"
+      ],
+      "Apariciones_Reales": 8,
+      "Total_PDFs_Area_Legibles": 11,
+      "Frecuencia_Empirica_Pct": "72.7%",
+      "Prob_Laplace_Pct": "69.2%",
+      "Prob_Recencia_Pct": "74.4%",
+      "IC_Wilson_95": "[43.4%, 90.3%]",
+      "Teorema_Rector": "Primera Ley de la Termodinámica (Principio de Conservación de la Energía): $Q = \\Delta U + W$. El calor absorbido por el"
+    },
+    {
+      "Materia": "Geometría",
+      "Area": "MATEMATICA",
+      "Tema": "Sólidos de Revolución: Cilindro Circular Recto",
+      "Keywords": [
+        "cilindro",
+        "circular",
+        "recto"
+      ],
+      "Apariciones_Reales": 8,
+      "Total_PDFs_Area_Legibles": 10,
+      "Frecuencia_Empirica_Pct": "80.0%",
+      "Prob_Laplace_Pct": "75.0%",
+      "Prob_Recencia_Pct": "73.3%",
+      "IC_Wilson_95": "[49.0%, 94.3%]",
+      "Teorema_Rector": "Volumen V = pi.r^2.h y Área lateral A_L = 2.pi.r.h"
+    },
+    {
+      "Materia": "Física",
+      "Area": "FISICA_QUIMICA",
+      "Tema": "Estática: Primera Condición de Equilibrio en Plano Inclinado",
+      "Keywords": [
+        "equilibrio",
+        "plano",
+        "inclinado"
+      ],
+      "Apariciones_Reales": 8,
+      "Total_PDFs_Area_Legibles": 11,
+      "Frecuencia_Empirica_Pct": "72.7%",
+      "Prob_Laplace_Pct": "69.2%",
+      "Prob_Recencia_Pct": "72.8%",
+      "IC_Wilson_95": "[43.4%, 90.3%]",
+      "Teorema_Rector": "Sigma F = 0 (Suma fuerzas en eje X = 0 y eje Y = 0) o Triángulo de fuerzas cerradas"
+    },
+    {
+      "Materia": "Humanidades",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Filosofía: Epistemología y Método Científico",
+      "Keywords": [
+        "epistemologia",
+        "cientifico"
+      ],
+      "Apariciones_Reales": 8,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "66.7%",
+      "Prob_Laplace_Pct": "64.3%",
+      "Prob_Recencia_Pct": "72.3%",
+      "IC_Wilson_95": "[39.1%, 86.2%]",
+      "Teorema_Rector": "Para Popper, una teoría es científica si formula predicciones arriesgadas que puedan ser contrastadas y potencialmente r"
+    },
+    {
+      "Materia": "Razonamiento Matemático",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Análisis Combinatorio: Principios Fundamentales",
+      "Keywords": [
+        "principios",
+        "fundamentales"
+      ],
+      "Apariciones_Reales": 8,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "66.7%",
+      "Prob_Laplace_Pct": "64.3%",
+      "Prob_Recencia_Pct": "72.3%",
+      "IC_Wilson_95": "[39.1%, 86.2%]",
+      "Teorema_Rector": "Si un evento consta de etapas secuenciales independientes con $n_1, n_2, \\dots$ formas, el total es $n_1 \\times n_2 \\tim"
+    },
+    {
+      "Materia": "Razonamiento Matemático",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Operadores Matemáticos con Regla Explícita",
+      "Keywords": [
+        "operadores",
+        "matematicos",
+        "explicita"
+      ],
+      "Apariciones_Reales": 8,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "66.7%",
+      "Prob_Laplace_Pct": "64.3%",
+      "Prob_Recencia_Pct": "71.0%",
+      "IC_Wilson_95": "[39.1%, 86.2%]",
+      "Teorema_Rector": "Se reemplazan las variables por los argumentos específicos en la ley de correspondencia del operador."
+    },
+    {
+      "Materia": "Humanidades",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Filosofía: Ética y Deontología",
+      "Keywords": [
+        "etica",
+        "deontologia"
+      ],
+      "Apariciones_Reales": 8,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "66.7%",
+      "Prob_Laplace_Pct": "64.3%",
+      "Prob_Recencia_Pct": "69.5%",
+      "IC_Wilson_95": "[39.1%, 86.2%]",
+      "Teorema_Rector": "El imperativo categórico kantiano es incondicional y autónomo, fundamentando el deber moral racional sin supeditarse a f"
+    },
+    {
+      "Materia": "Humanidades",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Economía: Estructuras de Mercado",
+      "Keywords": [
+        "mercado"
+      ],
+      "Apariciones_Reales": 8,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "66.7%",
+      "Prob_Laplace_Pct": "64.3%",
+      "Prob_Recencia_Pct": "68.0%",
+      "IC_Wilson_95": "[39.1%, 86.2%]",
+      "Teorema_Rector": "Oligopolio: pocos oferentes con interdependencia estratégica (ej. telefonía móvil, cemento, banca)."
+    },
+    {
+      "Materia": "Humanidades",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Economía: Ley de la Oferta y la Demanda",
+      "Keywords": [
+        "oferta",
+        "demanda"
+      ],
+      "Apariciones_Reales": 8,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "66.7%",
+      "Prob_Laplace_Pct": "64.3%",
+      "Prob_Recencia_Pct": "68.0%",
+      "IC_Wilson_95": "[39.1%, 86.2%]",
+      "Teorema_Rector": "Un desplazamiento de la curva de oferta hacia la derecha a lo largo de una curva de demanda fija reduce el precio de equ"
+    },
+    {
+      "Materia": "Álgebra",
+      "Area": "MATEMATICA",
+      "Tema": "Logaritmos y Ecuaciones Logarítmicas",
+      "Keywords": [
+        "logaritmos",
+        "logaritmicas"
+      ],
+      "Apariciones_Reales": 7,
+      "Total_PDFs_Area_Legibles": 10,
+      "Frecuencia_Empirica_Pct": "70.0%",
+      "Prob_Laplace_Pct": "66.7%",
+      "Prob_Recencia_Pct": "69.0%",
+      "IC_Wilson_95": "[39.7%, 89.2%]",
+      "Teorema_Rector": "log_b(x) = y <=> b^y = x, con x>0, b>0, b!=1. Regla de la cadena y cambio de base"
+    },
+    {
+      "Materia": "Física",
+      "Area": "FISICA_QUIMICA",
+      "Tema": "Cantidad de Movimiento y Teorema del Impulso",
+      "Keywords": [
+        "cantidad",
+        "movimiento",
+        "teorema",
+        "impulso"
+      ],
+      "Apariciones_Reales": 7,
+      "Total_PDFs_Area_Legibles": 11,
+      "Frecuencia_Empirica_Pct": "63.6%",
+      "Prob_Laplace_Pct": "61.5%",
+      "Prob_Recencia_Pct": "68.9%",
+      "IC_Wilson_95": "[35.4%, 84.8%]",
+      "Teorema_Rector": "Impulso I = F_media . Delta t = Delta p = m(vf - v0). En choques aislados: p_inicial = p_final"
+    },
+    {
+      "Materia": "Física",
+      "Area": "FISICA_QUIMICA",
+      "Tema": "Física Moderna: Efecto Fotoeléctrico de Einstein",
+      "Keywords": [
+        "efecto",
+        "fotoelectrico",
+        "einstein"
+      ],
+      "Apariciones_Reales": 7,
+      "Total_PDFs_Area_Legibles": 11,
+      "Frecuencia_Empirica_Pct": "63.6%",
+      "Prob_Laplace_Pct": "61.5%",
+      "Prob_Recencia_Pct": "68.9%",
+      "IC_Wilson_95": "[35.4%, 84.8%]",
+      "Teorema_Rector": "Energía del fotón E = h.f = h.c/lambda = phi (función trabajo) + E_k_max"
+    },
+    {
+      "Materia": "Física",
+      "Area": "FISICA_QUIMICA",
+      "Tema": "Energía Mecánica: Teorema de Conservación",
+      "Keywords": [
+        "teorema",
+        "conservacion"
+      ],
+      "Apariciones_Reales": 7,
+      "Total_PDFs_Area_Legibles": 11,
+      "Frecuencia_Empirica_Pct": "63.6%",
+      "Prob_Laplace_Pct": "61.5%",
+      "Prob_Recencia_Pct": "68.7%",
+      "IC_Wilson_95": "[35.4%, 84.8%]",
+      "Teorema_Rector": "E_mec_inicial = E_mec_final si solo actúan fuerzas conservativas; sino W_fnc = Delta E_mec"
+    },
+    {
+      "Materia": "Razonamiento Matemático",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Orden de Información: Distribución Circular",
+      "Keywords": [
+        "distribucion",
+        "circular"
+      ],
+      "Apariciones_Reales": 7,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "58.3%",
+      "Prob_Laplace_Pct": "57.1%",
+      "Prob_Recencia_Pct": "68.4%",
+      "IC_Wilson_95": "[32.0%, 80.7%]",
+      "Teorema_Rector": "En una mesa circular, 'a la derecha' o 'a la izquierda' se toma desde la perspectiva de la persona sentada mirando al ce"
+    },
+    {
+      "Materia": "Trigonometría",
+      "Area": "MATEMATICA",
+      "Tema": "Transformaciones de Suma a Producto",
+      "Keywords": [
+        "transformaciones",
+        "suma",
+        "producto"
+      ],
+      "Apariciones_Reales": 7,
+      "Total_PDFs_Area_Legibles": 10,
+      "Frecuencia_Empirica_Pct": "70.0%",
+      "Prob_Laplace_Pct": "66.7%",
+      "Prob_Recencia_Pct": "67.5%",
+      "IC_Wilson_95": "[39.7%, 89.2%]",
+      "Teorema_Rector": "Fórmulas de factorización trigonométrica (de suma a producto):"
+    },
+    {
+      "Materia": "Física",
+      "Area": "FISICA_QUIMICA",
+      "Tema": "Dinámica Lineal: Segunda Ley de Newton",
+      "Keywords": [
+        "newton"
+      ],
+      "Apariciones_Reales": 7,
+      "Total_PDFs_Area_Legibles": 11,
+      "Frecuencia_Empirica_Pct": "63.6%",
+      "Prob_Laplace_Pct": "61.5%",
+      "Prob_Recencia_Pct": "67.2%",
+      "IC_Wilson_95": "[35.4%, 84.8%]",
+      "Teorema_Rector": "F_neta = m . a (Fuerzas a favor de 'a' menos fuerzas en contra de 'a' = m.a)"
+    },
+    {
+      "Materia": "Álgebra",
+      "Area": "MATEMATICA",
+      "Tema": "Inecuaciones Fraccionarias y Método de Puntos Críticos",
+      "Keywords": [
+        "inecuaciones",
+        "fraccionarias",
+        "puntos",
+        "criticos"
+      ],
+      "Apariciones_Reales": 7,
+      "Total_PDFs_Area_Legibles": 10,
+      "Frecuencia_Empirica_Pct": "70.0%",
+      "Prob_Laplace_Pct": "66.7%",
+      "Prob_Recencia_Pct": "67.1%",
+      "IC_Wilson_95": "[39.7%, 89.2%]",
+      "Teorema_Rector": "Regla de los puntos críticos tras factorizar en R con denominadores != 0"
+    },
+    {
+      "Materia": "Química",
+      "Area": "FISICA_QUIMICA",
+      "Tema": "Electroquímica: Primera Ley de Faraday de la Electrólisis",
+      "Keywords": [
+        "faraday",
+        "electrolisis"
+      ],
+      "Apariciones_Reales": 7,
+      "Total_PDFs_Area_Legibles": 11,
+      "Frecuencia_Empirica_Pct": "63.6%",
+      "Prob_Laplace_Pct": "61.5%",
+      "Prob_Recencia_Pct": "62.7%",
+      "IC_Wilson_95": "[35.4%, 84.8%]",
+      "Teorema_Rector": "Masa depositada m = (P_eq . I . t) / 96500 con P_eq = Masa_Molar / Valencia"
+    },
+    {
+      "Materia": "Humanidades",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Historia Universal: Revolución Francesa",
+      "Keywords": [
+        "revolucion",
+        "francesa"
+      ],
+      "Apariciones_Reales": 7,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "58.3%",
+      "Prob_Laplace_Pct": "57.1%",
+      "Prob_Recencia_Pct": "55.1%",
+      "IC_Wilson_95": "[32.0%, 80.7%]",
+      "Teorema_Rector": "Aprobada el 26 de agosto de 1789, proclamó la libertad, la propiedad, la seguridad y la resistencia a la opresión como d"
+    },
+    {
+      "Materia": "Humanidades",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Historia Universal: Revolución Industrial",
+      "Keywords": [
+        "revolucion",
+        "industrial"
+      ],
+      "Apariciones_Reales": 7,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "58.3%",
+      "Prob_Laplace_Pct": "57.1%",
+      "Prob_Recencia_Pct": "55.1%",
+      "IC_Wilson_95": "[32.0%, 80.7%]",
+      "Teorema_Rector": "La máquina de vapor de James Watt (1769) transformó la industria textil, la minería del carbón y el transporte ferroviar"
+    },
+    {
+      "Materia": "Física",
+      "Area": "FISICA_QUIMICA",
+      "Tema": "Electrostática: Ley de Coulomb en el Vacío",
+      "Keywords": [
+        "coulomb",
+        "vacio"
+      ],
+      "Apariciones_Reales": 6,
+      "Total_PDFs_Area_Legibles": 11,
+      "Frecuencia_Empirica_Pct": "54.5%",
+      "Prob_Laplace_Pct": "53.8%",
+      "Prob_Recencia_Pct": "61.6%",
+      "IC_Wilson_95": "[28.0%, 78.7%]",
+      "Teorema_Rector": "F = k . |q1.q2| / d^2 con k = 9 x 10^9 N.m^2/C^2"
+    },
+    {
+      "Materia": "Trigonometría",
+      "Area": "MATEMATICA",
+      "Tema": "Identidades Trigonométricas Pitagóricas y Auxiliares",
+      "Keywords": [
+        "identidades",
+        "trigonometricas",
+        "pitagoricas",
+        "auxiliares"
+      ],
+      "Apariciones_Reales": 6,
+      "Total_PDFs_Area_Legibles": 10,
+      "Frecuencia_Empirica_Pct": "60.0%",
+      "Prob_Laplace_Pct": "58.3%",
+      "Prob_Recencia_Pct": "59.5%",
+      "IC_Wilson_95": "[31.3%, 83.2%]",
+      "Teorema_Rector": "Identidad de Legendre: $(a + b)^2 + (a - b)^2 = 2(a^2 + b^2)$. Combinada con la identidad pitagórica fundamental $\\sin^2"
+    },
+    {
+      "Materia": "Física",
+      "Area": "FISICA_QUIMICA",
+      "Tema": "Óptica Geométrica: Refracción de la Luz y Ley de Snell",
+      "Keywords": [
+        "refraccion",
+        "snell"
+      ],
+      "Apariciones_Reales": 6,
+      "Total_PDFs_Area_Legibles": 11,
+      "Frecuencia_Empirica_Pct": "54.5%",
+      "Prob_Laplace_Pct": "53.8%",
+      "Prob_Recencia_Pct": "58.1%",
+      "IC_Wilson_95": "[28.0%, 78.7%]",
+      "Teorema_Rector": "Ley de Snell para la refracción óptica: $n_1 \\sin\\theta_1 = n_2 \\sin\\theta_2$."
+    },
+    {
+      "Materia": "Humanidades",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Lógica Formal: Leyes Proposicionales",
+      "Keywords": [
+        "leyes",
+        "proposicionales"
+      ],
+      "Apariciones_Reales": 6,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "50.0%",
+      "Prob_Laplace_Pct": "50.0%",
+      "Prob_Recencia_Pct": "57.5%",
+      "IC_Wilson_95": "[25.4%, 74.6%]",
+      "Teorema_Rector": "Ley de la condicional o implicación material: $p \\to q \\equiv \\neg p \\lor q$."
+    },
+    {
+      "Materia": "Álgebra",
+      "Area": "MATEMATICA",
+      "Tema": "Teorema del Resto y Artificio de Cambio de Variable",
+      "Keywords": [
+        "teorema",
+        "resto",
+        "artificio",
+        "cambio",
+        "variable"
+      ],
+      "Apariciones_Reales": 6,
+      "Total_PDFs_Area_Legibles": 10,
+      "Frecuencia_Empirica_Pct": "60.0%",
+      "Prob_Laplace_Pct": "58.3%",
+      "Prob_Recencia_Pct": "57.0%",
+      "IC_Wilson_95": "[31.3%, 83.2%]",
+      "Teorema_Rector": "Regla práctica del Teorema del Resto: Se iguala el divisor a cero para obtener una relación algebraica que simplifique e"
+    },
+    {
+      "Materia": "Química",
+      "Area": "FISICA_QUIMICA",
+      "Tema": "Tabla Periódica: Variación de la Electronegatividad y Radio Atómico",
+      "Keywords": [
+        "electronegatividad",
+        "radio",
+        "atomico"
+      ],
+      "Apariciones_Reales": 6,
+      "Total_PDFs_Area_Legibles": 11,
+      "Frecuencia_Empirica_Pct": "54.5%",
+      "Prob_Laplace_Pct": "53.8%",
+      "Prob_Recencia_Pct": "56.7%",
+      "IC_Wilson_95": "[28.0%, 78.7%]",
+      "Teorema_Rector": "Electronegatividad aumenta hacia arriba y derecha (F es el mayor: 4.0). Radio atómico hacia abajo e izquierda"
+    },
+    {
+      "Materia": "Humanidades",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Geografía: Estructura de la Atmósfera",
+      "Keywords": [
+        "atmosfera"
+      ],
+      "Apariciones_Reales": 6,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "50.0%",
+      "Prob_Laplace_Pct": "50.0%",
+      "Prob_Recencia_Pct": "56.0%",
+      "IC_Wilson_95": "[25.4%, 74.6%]",
+      "Teorema_Rector": "La tropósfera (0-12 km) concentra el 75% de la masa de gas atmosférico y casi todo el vapor de agua."
+    },
+    {
+      "Materia": "Química",
+      "Area": "FISICA_QUIMICA",
+      "Tema": "Estructura Atómica: Números Cuánticos y Configuración Electrónica",
+      "Keywords": [
+        "cuanticos",
+        "configuracion",
+        "electronica"
+      ],
+      "Apariciones_Reales": 6,
+      "Total_PDFs_Area_Legibles": 11,
+      "Frecuencia_Empirica_Pct": "54.5%",
+      "Prob_Laplace_Pct": "53.8%",
+      "Prob_Recencia_Pct": "55.8%",
+      "IC_Wilson_95": "[28.0%, 78.7%]",
+      "Teorema_Rector": "Números cuánticos (n, l, ml, ms). Regla del serrucho (Aufbau)"
+    },
+    {
+      "Materia": "Razonamiento Matemático",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Análisis Combinatorio: Permutación Circular",
+      "Keywords": [
+        "permutacion",
+        "circular"
+      ],
+      "Apariciones_Reales": 6,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "50.0%",
+      "Prob_Laplace_Pct": "50.0%",
+      "Prob_Recencia_Pct": "55.5%",
+      "IC_Wilson_95": "[25.4%, 74.6%]",
+      "Teorema_Rector": "En ordenamientos circulares, se fija un elemento como referencia: $PC(n) = (n-1)!$."
+    },
+    {
+      "Materia": "Química",
+      "Area": "FISICA_QUIMICA",
+      "Tema": "Enlace Químico Covalente: Enlaces Sigma ($\\sigma$) y Pi ($\\pi$)",
+      "Keywords": [
+        "enlaces",
+        "sigma"
+      ],
+      "Apariciones_Reales": 6,
+      "Total_PDFs_Area_Legibles": 11,
+      "Frecuencia_Empirica_Pct": "54.5%",
+      "Prob_Laplace_Pct": "53.8%",
+      "Prob_Recencia_Pct": "55.3%",
+      "IC_Wilson_95": "[28.0%, 78.7%]",
+      "Teorema_Rector": "En un enlace simple hay $1\\sigma$. En un enlace doble hay $1\\sigma$ y $1\\pi$. En un enlace triple hay $1\\sigma$ y $2\\pi$"
+    },
+    {
+      "Materia": "Razonamiento Verbal",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Conectores Lógicos Interoracionales",
+      "Keywords": [
+        "conectores",
+        "logicos",
+        "interoracionales"
+      ],
+      "Apariciones_Reales": 6,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "50.0%",
+      "Prob_Laplace_Pct": "50.0%",
+      "Prob_Recencia_Pct": "54.5%",
+      "IC_Wilson_95": "[25.4%, 74.6%]",
+      "Teorema_Rector": "El primer enlace introduce un contraste adversativo ('sin embargo') y el segundo una deducción lógica causal ('por tanto"
+    },
+    {
+      "Materia": "Química",
+      "Area": "FISICA_QUIMICA",
+      "Tema": "Soluciones Químicas: Cálculo de la Molaridad (M)",
+      "Keywords": [
+        "molaridad"
+      ],
+      "Apariciones_Reales": 6,
+      "Total_PDFs_Area_Legibles": 11,
+      "Frecuencia_Empirica_Pct": "54.5%",
+      "Prob_Laplace_Pct": "53.8%",
+      "Prob_Recencia_Pct": "54.1%",
+      "IC_Wilson_95": "[28.0%, 78.7%]",
+      "Teorema_Rector": "La Molaridad ($M$) expresa el número de moles de soluto disueltos por cada litro de solución: $M = \\frac{n_{\\text{soluto"
+    },
+    {
+      "Materia": "Razonamiento Matemático",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Áreas de Regiones Sombreadas",
+      "Keywords": [
+        "areas",
+        "regiones",
+        "sombreadas"
+      ],
+      "Apariciones_Reales": 6,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "50.0%",
+      "Prob_Laplace_Pct": "50.0%",
+      "Prob_Recencia_Pct": "51.6%",
+      "IC_Wilson_95": "[25.4%, 74.6%]",
+      "Teorema_Rector": "El cuadrado formado al unir los puntos medios de los lados de un cuadrado tiene exactamente la mitad del área del cuadra"
+    },
+    {
+      "Materia": "Física",
+      "Area": "FISICA_QUIMICA",
+      "Tema": "Inducción Electromagnética: Ley de Faraday",
+      "Keywords": [
+        "faraday"
+      ],
+      "Apariciones_Reales": 6,
+      "Total_PDFs_Area_Legibles": 11,
+      "Frecuencia_Empirica_Pct": "54.5%",
+      "Prob_Laplace_Pct": "53.8%",
+      "Prob_Recencia_Pct": "49.2%",
+      "IC_Wilson_95": "[28.0%, 78.7%]",
+      "Teorema_Rector": "FEM inducida |epsilon| = Delta Phi_B / Delta t con flujo Phi_B = B . A . cos(theta)"
+    },
+    {
+      "Materia": "Humanidades",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Historia del Perú: Horizonte Medio (Imperio Wari)",
+      "Keywords": [
+        "horizonte",
+        "medio",
+        "imperio",
+        "wari"
+      ],
+      "Apariciones_Reales": 6,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "50.0%",
+      "Prob_Laplace_Pct": "50.0%",
+      "Prob_Recencia_Pct": "48.8%",
+      "IC_Wilson_95": "[25.4%, 74.6%]",
+      "Teorema_Rector": "Wari destacó por su urbanismo planificado con ciudades como Pikillacta, Huiracochapampa y una red vial precursora del Qh"
+    },
+    {
+      "Materia": "Razonamiento Verbal",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Aptitud Verbal: Inferencia",
+      "Keywords": [
+        "inferencia"
+      ],
+      "Apariciones_Reales": 6,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "50.0%",
+      "Prob_Laplace_Pct": "50.0%",
+      "Prob_Recencia_Pct": "48.5%",
+      "IC_Wilson_95": "[25.4%, 74.6%]",
+      "Teorema_Rector": "Dominio de la norma estándar y análisis semántico-pragmático formal."
+    },
+    {
+      "Materia": "Física",
+      "Area": "FISICA_QUIMICA",
+      "Tema": "Cinemática Bidimensional: Movimiento Parabólico de Caída Libre",
+      "Keywords": [
+        "movimiento",
+        "parabolico",
+        "caida",
+        "libre"
+      ],
+      "Apariciones_Reales": 6,
+      "Total_PDFs_Area_Legibles": 11,
+      "Frecuencia_Empirica_Pct": "54.5%",
+      "Prob_Laplace_Pct": "53.8%",
+      "Prob_Recencia_Pct": "47.7%",
+      "IC_Wilson_95": "[28.0%, 78.7%]",
+      "Teorema_Rector": "Eje X con MRU (vx = v0 cos theta), Eje Y con MVCL (vy = v0 sen theta - gt)"
+    },
+    {
+      "Materia": "Razonamiento Matemático",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Orden de Información: Ordenamiento Lineal",
+      "Keywords": [
+        "ordenamiento",
+        "lineal"
+      ],
+      "Apariciones_Reales": 6,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "50.0%",
+      "Prob_Laplace_Pct": "50.0%",
+      "Prob_Recencia_Pct": "47.1%",
+      "IC_Wilson_95": "[25.4%, 74.6%]",
+      "Teorema_Rector": "Se ubican las posiciones fijas en una columna vertical y se descartan inconsistencias."
+    },
+    {
+      "Materia": "Razonamiento Matemático",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Probabilidad Condicional",
+      "Keywords": [
+        "probabilidad",
+        "condicional"
+      ],
+      "Apariciones_Reales": 5,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "41.7%",
+      "Prob_Laplace_Pct": "42.9%",
+      "Prob_Recencia_Pct": "56.6%",
+      "IC_Wilson_95": "[19.3%, 68.0%]",
+      "Teorema_Rector": "Probabilidad condicional: $P(C|F) = \\frac{P(C \\cap F)}{P(F)}$."
+    },
+    {
+      "Materia": "Física",
+      "Area": "FISICA_QUIMICA",
+      "Tema": "Capacitancia y Energía Almacenada en un Condensador",
+      "Keywords": [
+        "capacitancia",
+        "energia",
+        "almacenada",
+        "condensador"
+      ],
+      "Apariciones_Reales": 5,
+      "Total_PDFs_Area_Legibles": 11,
+      "Frecuencia_Empirica_Pct": "45.5%",
+      "Prob_Laplace_Pct": "46.2%",
+      "Prob_Recencia_Pct": "53.1%",
+      "IC_Wilson_95": "[21.3%, 72.0%]",
+      "Teorema_Rector": "La energía potencial eléctrica almacenada en el campo eléctrico de un capacitor cargado es $U = \\frac{1}{2} C V^2$."
+    },
+    {
+      "Materia": "Química",
+      "Area": "FISICA_QUIMICA",
+      "Tema": "Química Orgánica: Nomenclatura IUPAC de Ácidos Carboxílicos",
+      "Keywords": [
+        "nomenclatura",
+        "iupac",
+        "acidos",
+        "carboxilicos"
+      ],
+      "Apariciones_Reales": 5,
+      "Total_PDFs_Area_Legibles": 11,
+      "Frecuencia_Empirica_Pct": "45.5%",
+      "Prob_Laplace_Pct": "46.2%",
+      "Prob_Recencia_Pct": "53.1%",
+      "IC_Wilson_95": "[21.3%, 72.0%]",
+      "Teorema_Rector": "Los ácidos carboxílicos se nombran con el prefijo según el número de carbonos terminado en el sufijo '-oico'. Para dos c"
+    },
+    {
+      "Materia": "Razonamiento Matemático",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Análisis Combinatorio: Combinaciones Simples",
+      "Keywords": [
+        "combinaciones",
+        "simples"
+      ],
+      "Apariciones_Reales": 5,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "41.7%",
+      "Prob_Laplace_Pct": "42.9%",
+      "Prob_Recencia_Pct": "52.2%",
+      "IC_Wilson_95": "[19.3%, 68.0%]",
+      "Teorema_Rector": "El número de formas de elegir $k$ elementos de un total de $n$ sin importar el orden es $C(n, k) = \\frac{n!}{k!(n-k)!}$."
+    },
+    {
+      "Materia": "Razonamiento Matemático",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Conteo de Figuras Geométricas",
+      "Keywords": [
+        "conteo",
+        "figuras",
+        "geometricas"
+      ],
+      "Apariciones_Reales": 5,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "41.7%",
+      "Prob_Laplace_Pct": "42.9%",
+      "Prob_Recencia_Pct": "47.9%",
+      "IC_Wilson_95": "[19.3%, 68.0%]",
+      "Teorema_Rector": "Para $n$ espacios simples en la base, el número de triángulos es $\\frac{n(n+1)}{2}$."
+    },
+    {
+      "Materia": "Razonamiento Verbal",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Aptitud Verbal: Analogía",
+      "Keywords": [
+        "analogia"
+      ],
+      "Apariciones_Reales": 5,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "41.7%",
+      "Prob_Laplace_Pct": "42.9%",
+      "Prob_Recencia_Pct": "46.0%",
+      "IC_Wilson_95": "[19.3%, 68.0%]",
+      "Teorema_Rector": "Dominio de la norma estándar y análisis semántico-pragmático formal."
+    },
+    {
+      "Materia": "Química",
+      "Area": "FISICA_QUIMICA",
+      "Tema": "Ácidos y Bases: Concepto y Cálculo del pH",
+      "Keywords": [
+        "ph"
+      ],
+      "Apariciones_Reales": 5,
+      "Total_PDFs_Area_Legibles": 11,
+      "Frecuencia_Empirica_Pct": "45.5%",
+      "Prob_Laplace_Pct": "46.2%",
+      "Prob_Recencia_Pct": "43.6%",
+      "IC_Wilson_95": "[21.3%, 72.0%]",
+      "Teorema_Rector": "El ácido clorhídrico es un ácido monoprótico fuerte que se disocia al 100% en agua: $[H_3O^+] = [HCl] = 10^{-3}$ M. Por "
+    },
+    {
+      "Materia": "Química",
+      "Area": "FISICA_QUIMICA",
+      "Tema": "Equilibrio Iónico del Agua: Relación pH + pOH = 14",
+      "Keywords": [
+        "ph",
+        "poh"
+      ],
+      "Apariciones_Reales": 5,
+      "Total_PDFs_Area_Legibles": 11,
+      "Frecuencia_Empirica_Pct": "45.5%",
+      "Prob_Laplace_Pct": "46.2%",
+      "Prob_Recencia_Pct": "43.6%",
+      "IC_Wilson_95": "[21.3%, 72.0%]",
+      "Teorema_Rector": "A 25 °C, $\\text{pOH} = -\\log[OH^-]$ y se cumple que $\\text{pH} + \\text{pOH} = 14$."
+    },
+    {
+      "Materia": "Aritmética",
+      "Area": "MATEMATICA",
+      "Tema": "Estudio de los Divisores de un Entero Positivo",
+      "Keywords": [
+        "estudio",
+        "divisores",
+        "entero",
+        "positivo"
+      ],
+      "Apariciones_Reales": 4,
+      "Total_PDFs_Area_Legibles": 10,
+      "Frecuencia_Empirica_Pct": "40.0%",
+      "Prob_Laplace_Pct": "41.7%",
+      "Prob_Recencia_Pct": "54.6%",
+      "IC_Wilson_95": "[16.8%, 68.7%]",
+      "Teorema_Rector": "Descomposición canónica: CD(N) = (a+1)(b+1)(c+1)"
+    },
+    {
+      "Materia": "Aritmética",
+      "Area": "MATEMATICA",
+      "Tema": "Divisibilidad y Teorema de Euler / Fermat",
+      "Keywords": [
+        "divisibilidad",
+        "teorema",
+        "euler",
+        "fermat"
+      ],
+      "Apariciones_Reales": 4,
+      "Total_PDFs_Area_Legibles": 10,
+      "Frecuencia_Empirica_Pct": "40.0%",
+      "Prob_Laplace_Pct": "41.7%",
+      "Prob_Recencia_Pct": "45.2%",
+      "IC_Wilson_95": "[16.8%, 68.7%]",
+      "Teorema_Rector": "Pequeño Teorema de Fermat: a^(p-1) = 1 (mod p) si p es primo"
+    },
+    {
+      "Materia": "Geometría",
+      "Area": "MATEMATICA",
+      "Tema": "Geometría Analítica: La Parábola con Vértice en el Origen",
+      "Keywords": [
+        "parabola",
+        "vertice",
+        "origen"
+      ],
+      "Apariciones_Reales": 4,
+      "Total_PDFs_Area_Legibles": 10,
+      "Frecuencia_Empirica_Pct": "40.0%",
+      "Prob_Laplace_Pct": "41.7%",
+      "Prob_Recencia_Pct": "43.2%",
+      "IC_Wilson_95": "[16.8%, 68.7%]",
+      "Teorema_Rector": "Una parábola horizontal con vértice en el origen y foco en $(p, 0)$ tiene por ecuación canónica $y^2 = 4px$. El parámetr"
+    },
+    {
+      "Materia": "Álgebra",
+      "Area": "MATEMATICA",
+      "Tema": "Identidades de Legendre y Cauchy (Productos Notables)",
+      "Keywords": [
+        "identidades",
+        "legendre",
+        "cauchy",
+        "productos",
+        "notables"
+      ],
+      "Apariciones_Reales": 4,
+      "Total_PDFs_Area_Legibles": 10,
+      "Frecuencia_Empirica_Pct": "40.0%",
+      "Prob_Laplace_Pct": "41.7%",
+      "Prob_Recencia_Pct": "43.0%",
+      "IC_Wilson_95": "[16.8%, 68.7%]",
+      "Teorema_Rector": "Identidad semidesplegada de Cauchy para la suma de cubos: $(a + b)^3 = a^3 + b^3 + 3ab(a + b) \\implies a^3 + b^3 = (a + "
+    },
+    {
+      "Materia": "Trigonometría",
+      "Area": "MATEMATICA",
+      "Tema": "Resolución de Triángulos: Ley de Cosenos",
+      "Keywords": [
+        "cosenos"
+      ],
+      "Apariciones_Reales": 4,
+      "Total_PDFs_Area_Legibles": 10,
+      "Frecuencia_Empirica_Pct": "40.0%",
+      "Prob_Laplace_Pct": "41.7%",
+      "Prob_Recencia_Pct": "42.0%",
+      "IC_Wilson_95": "[16.8%, 68.7%]",
+      "Teorema_Rector": "c^2 = a^2 + b^2 - 2ab cos(C)"
+    },
+    {
+      "Materia": "Química",
+      "Area": "FISICA_QUIMICA",
+      "Tema": "Fuerzas Intermoleculares y Puntos de Ebullición",
+      "Keywords": [
+        "fuerzas",
+        "intermoleculares",
+        "puntos",
+        "ebullicion"
+      ],
+      "Apariciones_Reales": 4,
+      "Total_PDFs_Area_Legibles": 11,
+      "Frecuencia_Empirica_Pct": "36.4%",
+      "Prob_Laplace_Pct": "38.5%",
+      "Prob_Recencia_Pct": "41.6%",
+      "IC_Wilson_95": "[15.2%, 64.6%]",
+      "Teorema_Rector": "Puente de hidrógeno (H unido a F, O, N) > Dipolo-dipolo > London"
+    },
+    {
+      "Materia": "Física",
+      "Area": "FISICA_QUIMICA",
+      "Tema": "Termodinámica: Eficiencia Máxima de una Máquina de Carnot",
+      "Keywords": [
+        "eficiencia",
+        "maxima",
+        "maquina",
+        "carnot"
+      ],
+      "Apariciones_Reales": 4,
+      "Total_PDFs_Area_Legibles": 11,
+      "Frecuencia_Empirica_Pct": "36.4%",
+      "Prob_Laplace_Pct": "38.5%",
+      "Prob_Recencia_Pct": "39.9%",
+      "IC_Wilson_95": "[15.2%, 64.6%]",
+      "Teorema_Rector": "Eficiencia del ciclo de Carnot: $\\eta = 1 - \\frac{T_C}{T_H}$, donde las temperaturas DEBEN expresarse rigurosamente en e"
+    },
+    {
+      "Materia": "Razonamiento Matemático",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Cronometría: Ángulos entre Manecillas del Reloj",
+      "Keywords": [
+        "angulos",
+        "entre",
+        "manecillas",
+        "reloj"
+      ],
+      "Apariciones_Reales": 4,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "33.3%",
+      "Prob_Laplace_Pct": "35.7%",
+      "Prob_Recencia_Pct": "35.4%",
+      "IC_Wilson_95": "[13.8%, 60.9%]",
+      "Teorema_Rector": "Para $H$ horas y $M$ minutos, el ángulo agudo o convexo entre manecillas es $\\theta = |30H - 5.5M|$."
+    },
+    {
+      "Materia": "Humanidades",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Geografía: Cuencas Hidrográficas del Perú",
+      "Keywords": [
+        "cuencas",
+        "hidrograficas",
+        "peru"
+      ],
+      "Apariciones_Reales": 4,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "33.3%",
+      "Prob_Laplace_Pct": "35.7%",
+      "Prob_Recencia_Pct": "30.5%",
+      "IC_Wilson_95": "[13.8%, 60.9%]",
+      "Teorema_Rector": "Los 53 ríos de la costa son transversales, de alta pendiente (torrenciales) y dependen de las lluvias andinas estivales."
+    },
+    {
+      "Materia": "Geometría",
+      "Area": "MATEMATICA",
+      "Tema": "Ángulos Formados por Bisectrices Interiores",
+      "Keywords": [
+        "angulos",
+        "formados",
+        "bisectrices",
+        "interiores"
+      ],
+      "Apariciones_Reales": 3,
+      "Total_PDFs_Area_Legibles": 10,
+      "Frecuencia_Empirica_Pct": "30.0%",
+      "Prob_Laplace_Pct": "33.3%",
+      "Prob_Recencia_Pct": "39.5%",
+      "IC_Wilson_95": "[10.8%, 60.3%]",
+      "Teorema_Rector": "Angulo formado por bisectrices interiores: x = 90° + A/2"
+    },
+    {
+      "Materia": "Razonamiento Matemático",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Operaciones Binarias en Conjuntos Finitos",
+      "Keywords": [
+        "operaciones",
+        "binarias",
+        "conjuntos",
+        "finitos"
+      ],
+      "Apariciones_Reales": 3,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "25.0%",
+      "Prob_Laplace_Pct": "28.6%",
+      "Prob_Recencia_Pct": "38.8%",
+      "IC_Wilson_95": "[8.9%, 53.2%]",
+      "Teorema_Rector": "El elemento neutro $e$ reproduce idénticamente la fila y columna principal. El inverso $a^{-1}$ verifica $a * a^{-1} = e"
+    },
+    {
+      "Materia": "Razonamiento Verbal",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Aptitud Verbal: Incompatibilidad",
+      "Keywords": [
+        "incompatibilidad"
+      ],
+      "Apariciones_Reales": 3,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "25.0%",
+      "Prob_Laplace_Pct": "28.6%",
+      "Prob_Recencia_Pct": "29.7%",
+      "IC_Wilson_95": "[8.9%, 53.2%]",
+      "Teorema_Rector": "Dominio de la norma estándar y análisis semántico-pragmático formal."
+    },
+    {
+      "Materia": "Álgebra",
+      "Area": "MATEMATICA",
+      "Tema": "Propiedades de los Determinantes",
+      "Keywords": [
+        "determinantes"
+      ],
+      "Apariciones_Reales": 3,
+      "Total_PDFs_Area_Legibles": 10,
+      "Frecuencia_Empirica_Pct": "30.0%",
+      "Prob_Laplace_Pct": "33.3%",
+      "Prob_Recencia_Pct": "29.4%",
+      "IC_Wilson_95": "[10.8%, 60.3%]",
+      "Teorema_Rector": "Propiedad fundamental de determinantes: Si $A$ es una matriz de orden $n \\times n$ y $k \\in \\mathbb{{R}}$, entonces $\\de"
+    },
+    {
+      "Materia": "Física",
+      "Area": "FISICA_QUIMICA",
+      "Tema": "Cinemática: Movimiento Rectilíneo Uniformemente Variado (MRUV)",
+      "Keywords": [
+        "mruv",
+        "movimiento",
+        "rectilineo",
+        "uniformemente",
+        "variado"
+      ],
+      "Apariciones_Reales": 3,
+      "Total_PDFs_Area_Legibles": 11,
+      "Frecuencia_Empirica_Pct": "27.3%",
+      "Prob_Laplace_Pct": "30.8%",
+      "Prob_Recencia_Pct": "28.0%",
+      "IC_Wilson_95": "[9.7%, 56.6%]",
+      "Teorema_Rector": "d = v0.t + (1/2)a.t^2 ; vf^2 = v0^2 + 2ad ; d = ((v0 + vf)/2).t"
+    },
+    {
+      "Materia": "Humanidades",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Geografía del Perú: El Mar Peruano y Corriente de Humboldt",
+      "Keywords": [
+        "peruano",
+        "corriente",
+        "humboldt"
+      ],
+      "Apariciones_Reales": 3,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "25.0%",
+      "Prob_Laplace_Pct": "28.6%",
+      "Prob_Recencia_Pct": "20.9%",
+      "IC_Wilson_95": "[8.9%, 53.2%]",
+      "Teorema_Rector": "El fenómeno de afloramiento, impulsado por los vientos alisios del sureste, nutre al fitoplancton que sustenta la cadena"
+    },
+    {
+      "Materia": "Razonamiento Verbal",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Aptitud Verbal: Sinonimia",
+      "Keywords": [
+        "sinonimia"
+      ],
+      "Apariciones_Reales": 2,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "16.7%",
+      "Prob_Laplace_Pct": "21.4%",
+      "Prob_Recencia_Pct": "29.0%",
+      "IC_Wilson_95": "[4.7%, 44.8%]",
+      "Teorema_Rector": "Dominio de la norma estándar y análisis semántico-pragmático formal."
+    },
+    {
+      "Materia": "Razonamiento Matemático",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Sistemas Lineales Aplicados a Monedas",
+      "Keywords": [
+        "lineales",
+        "aplicados",
+        "monedas"
+      ],
+      "Apariciones_Reales": 2,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "16.7%",
+      "Prob_Laplace_Pct": "21.4%",
+      "Prob_Recencia_Pct": "27.2%",
+      "IC_Wilson_95": "[4.7%, 44.8%]",
+      "Teorema_Rector": "Sistema de dos ecuaciones con dos incógnitas: $x + y = N$, $2x + 5y = M$."
+    },
+    {
+      "Materia": "Aritmética",
+      "Area": "MATEMATICA",
+      "Tema": "Regla del Tanto por Ciento y Aplicaciones Comerciales",
+      "Keywords": [
+        "tanto",
+        "ciento",
+        "comerciales"
+      ],
+      "Apariciones_Reales": 2,
+      "Total_PDFs_Area_Legibles": 10,
+      "Frecuencia_Empirica_Pct": "20.0%",
+      "Prob_Laplace_Pct": "25.0%",
+      "Prob_Recencia_Pct": "27.1%",
+      "IC_Wilson_95": "[5.7%, 51.0%]",
+      "Teorema_Rector": "Ecuación comercial fundamental: $P_v = P_c + G$. Si la ganancia $G$ está referida al costo: $P_v = P_c + 0.20 P_c = 1.20"
+    },
+    {
+      "Materia": "Física",
+      "Area": "FISICA_QUIMICA",
+      "Tema": "Electrodinámica: Circuitos y Resistencia Equivalente",
+      "Keywords": [
+        "circuitos",
+        "resistencia",
+        "equivalente"
+      ],
+      "Apariciones_Reales": 2,
+      "Total_PDFs_Area_Legibles": 11,
+      "Frecuencia_Empirica_Pct": "18.2%",
+      "Prob_Laplace_Pct": "23.1%",
+      "Prob_Recencia_Pct": "27.1%",
+      "IC_Wilson_95": "[5.1%, 47.7%]",
+      "Teorema_Rector": "Ley de Ohm: V = I . R. Serie: R_eq = R1+R2; Paralelo: 1/R_eq = 1/R1 + 1/R2. Potencia P = I^2.R"
+    },
+    {
+      "Materia": "Razonamiento Matemático",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Cuadros de Decisiones y Test de Asignación",
+      "Keywords": [
+        "cuadros",
+        "decisiones",
+        "test",
+        "asignacion"
+      ],
+      "Apariciones_Reales": 2,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "16.7%",
+      "Prob_Laplace_Pct": "21.4%",
+      "Prob_Recencia_Pct": "25.8%",
+      "IC_Wilson_95": "[4.7%, 44.8%]",
+      "Teorema_Rector": "Matriz lógica con valores únicos por fila y columna."
+    },
+    {
+      "Materia": "Razonamiento Matemático",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Relaciones de Parentesco",
+      "Keywords": [
+        "parentesco"
+      ],
+      "Apariciones_Reales": 2,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "16.7%",
+      "Prob_Laplace_Pct": "21.4%",
+      "Prob_Recencia_Pct": "24.3%",
+      "IC_Wilson_95": "[4.7%, 44.8%]",
+      "Teorema_Rector": "Se lee de atrás hacia adelante: 'el padre de mi padre' = mi abuelo paterno. 'El único hijo de mi abuelo' = mi padre."
+    },
+    {
+      "Materia": "Razonamiento Matemático",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Suficiencia de Datos: Aritmética y Álgebra",
+      "Keywords": [
+        "aritmetica",
+        "algebra"
+      ],
+      "Apariciones_Reales": 2,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "16.7%",
+      "Prob_Laplace_Pct": "21.4%",
+      "Prob_Recencia_Pct": "24.3%",
+      "IC_Wilson_95": "[4.7%, 44.8%]",
+      "Teorema_Rector": "La condición (1) arroja dos valores posibles ($x = \\pm 5$). La condición (2) desempata el signo."
+    },
+    {
+      "Materia": "Humanidades",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Historia del Perú: Guerra del Guano y del Salitre",
+      "Keywords": [
+        "guerra",
+        "guano",
+        "salitre"
+      ],
+      "Apariciones_Reales": 2,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "16.7%",
+      "Prob_Laplace_Pct": "21.4%",
+      "Prob_Recencia_Pct": "22.9%",
+      "IC_Wilson_95": "[4.7%, 44.8%]",
+      "Teorema_Rector": "Al invadir Chile la ciudad boliviana de Antofagasta en febrero de 1879, Chile exigió la neutralidad de Perú; ante la neg"
+    },
+    {
+      "Materia": "Química",
+      "Area": "FISICA_QUIMICA",
+      "Tema": "Soluciones: Ley de Dilución",
+      "Keywords": [
+        "dilucion"
+      ],
+      "Apariciones_Reales": 2,
+      "Total_PDFs_Area_Legibles": 11,
+      "Frecuencia_Empirica_Pct": "18.2%",
+      "Prob_Laplace_Pct": "23.1%",
+      "Prob_Recencia_Pct": "22.3%",
+      "IC_Wilson_95": "[5.1%, 47.7%]",
+      "Teorema_Rector": "Molaridad M = n / V_L. Dilución: C1 . V1 = C2 . V2 (los moles se conservan)"
+    },
+    {
+      "Materia": "Trigonometría",
+      "Area": "MATEMATICA",
+      "Tema": "Identidades de Arco Doble",
+      "Keywords": [
+        "identidades",
+        "arco",
+        "doble"
+      ],
+      "Apariciones_Reales": 2,
+      "Total_PDFs_Area_Legibles": 10,
+      "Frecuencia_Empirica_Pct": "20.0%",
+      "Prob_Laplace_Pct": "25.0%",
+      "Prob_Recencia_Pct": "21.9%",
+      "IC_Wilson_95": "[5.7%, 51.0%]",
+      "Teorema_Rector": "sen(2x) = 2 sen x cos x ; cos(2x) = cos^2 x - sen^2 x = 1 - 2 sen^2 x = 2 cos^2 x - 1"
+    },
+    {
+      "Materia": "Razonamiento Matemático",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Cuadrados Mágicos Aditivos de Orden 3",
+      "Keywords": [
+        "cuadrados",
+        "magicos",
+        "aditivos",
+        "orden"
+      ],
+      "Apariciones_Reales": 2,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "16.7%",
+      "Prob_Laplace_Pct": "21.4%",
+      "Prob_Recencia_Pct": "21.5%",
+      "IC_Wilson_95": "[4.7%, 44.8%]",
+      "Teorema_Rector": "En todo cuadrado mágico aditivo de orden 3, la suma mágica $S$ verifica estrictamente $S = 3 \\times C$, siendo $C$ el ca"
+    },
+    {
+      "Materia": "Razonamiento Matemático",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Optimización Algebraica: Máximos y Mínimos",
+      "Keywords": [
+        "maximos",
+        "minimos"
+      ],
+      "Apariciones_Reales": 2,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "16.7%",
+      "Prob_Laplace_Pct": "21.4%",
+      "Prob_Recencia_Pct": "21.3%",
+      "IC_Wilson_95": "[4.7%, 44.8%]",
+      "Teorema_Rector": "Para suma constante, el producto de dos reales positivos alcanza su valor máximo cuando ambos son iguales ($x = y$)."
+    },
+    {
+      "Materia": "Humanidades",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Economía: Factores Productivos y Retribuciones",
+      "Keywords": [
+        "factores",
+        "productivos",
+        "retribuciones"
+      ],
+      "Apariciones_Reales": 2,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "16.7%",
+      "Prob_Laplace_Pct": "21.4%",
+      "Prob_Recencia_Pct": "17.0%",
+      "IC_Wilson_95": "[4.7%, 44.8%]",
+      "Teorema_Rector": "Naturaleza $\\to$ Renta; Trabajo $\\to$ Salario; Capital $\\to$ Interés; Empresa $\\to$ Beneficio/Ganancia; Estado $\\to$ Tri"
+    },
+    {
+      "Materia": "Física",
+      "Area": "FISICA_QUIMICA",
+      "Tema": "Análisis Dimensional y Principio de Homogeneidad de Fourier",
+      "Keywords": [
+        "dimensional",
+        "homogeneidad",
+        "fourier"
+      ],
+      "Apariciones_Reales": 2,
+      "Total_PDFs_Area_Legibles": 11,
+      "Frecuencia_Empirica_Pct": "18.2%",
+      "Prob_Laplace_Pct": "23.1%",
+      "Prob_Recencia_Pct": "16.4%",
+      "IC_Wilson_95": "[5.1%, 47.7%]",
+      "Teorema_Rector": "Principio de Homogeneidad de Fourier: En una ecuación física válida, todos los términos que se suman o restan deben tene"
+    },
+    {
+      "Materia": "Humanidades",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Historia Universal: Grecia Clásica",
+      "Keywords": [
+        "grecia",
+        "clasica"
+      ],
+      "Apariciones_Reales": 2,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "16.7%",
+      "Prob_Laplace_Pct": "21.4%",
+      "Prob_Recencia_Pct": "15.6%",
+      "IC_Wilson_95": "[4.7%, 44.8%]",
+      "Teorema_Rector": "La Eclesía era la asamblea soberana directa donde los ciudadanos varones libres debatían y votaban leyes y la guerra."
+    },
+    {
+      "Materia": "Química",
+      "Area": "FISICA_QUIMICA",
+      "Tema": "Equilibrio Químico: Principio de Le Chatelier",
+      "Keywords": [
+        "chatelier"
+      ],
+      "Apariciones_Reales": 2,
+      "Total_PDFs_Area_Legibles": 11,
+      "Frecuencia_Empirica_Pct": "18.2%",
+      "Prob_Laplace_Pct": "23.1%",
+      "Prob_Recencia_Pct": "14.9%",
+      "IC_Wilson_95": "[5.1%, 47.7%]",
+      "Teorema_Rector": "Constante K_c y K_p = K_c(RT)^(Delta n). El equilibrio se desplaza para contrarrestar la perturbación"
+    },
+    {
+      "Materia": "Aritmética",
+      "Area": "MATEMATICA",
+      "Tema": "Magnitudes Inversamente Proporcionales y Regla de Tres",
+      "Keywords": [
+        "magnitudes",
+        "inversamente",
+        "proporcionales",
+        "tres"
+      ],
+      "Apariciones_Reales": 1,
+      "Total_PDFs_Area_Legibles": 10,
+      "Frecuencia_Empirica_Pct": "10.0%",
+      "Prob_Laplace_Pct": "16.7%",
+      "Prob_Recencia_Pct": "21.3%",
+      "IC_Wilson_95": "[1.8%, 40.4%]",
+      "Teorema_Rector": "La cantidad de obreros y el tiempo empleado en realizar una obra fija son magnitudes inversamente proporcionales (I.P.),"
+    },
+    {
+      "Materia": "Física",
+      "Area": "FISICA_QUIMICA",
+      "Tema": "Hidrostática: Principio de Arquímedes y Empuje Hidrostático",
+      "Keywords": [
+        "arquimedes",
+        "empuje",
+        "hidrostatico"
+      ],
+      "Apariciones_Reales": 1,
+      "Total_PDFs_Area_Legibles": 11,
+      "Frecuencia_Empirica_Pct": "9.1%",
+      "Prob_Laplace_Pct": "15.4%",
+      "Prob_Recencia_Pct": "20.3%",
+      "IC_Wilson_95": "[1.6%, 37.7%]",
+      "Teorema_Rector": "Empuje E = rho_liquido . g . V_sumergido. Peso aparente = Peso real - E"
+    },
+    {
+      "Materia": "Humanidades",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Lógica Formal: Falacias No Formales",
+      "Keywords": [
+        "falacias",
+        "formales"
+      ],
+      "Apariciones_Reales": 1,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "8.3%",
+      "Prob_Laplace_Pct": "14.3%",
+      "Prob_Recencia_Pct": "19.4%",
+      "IC_Wilson_95": "[1.5%, 35.4%]",
+      "Teorema_Rector": "La falacia ad hominem descalifica un argumento atacando características personales de quien lo emite en lugar de refutar"
+    },
+    {
+      "Materia": "Aritmética",
+      "Area": "MATEMATICA",
+      "Tema": "Razones Geométricas y Proporcionalidad",
+      "Keywords": [
+        "razones",
+        "geometricas",
+        "proporcionalidad"
+      ],
+      "Apariciones_Reales": 1,
+      "Total_PDFs_Area_Legibles": 10,
+      "Frecuencia_Empirica_Pct": "10.0%",
+      "Prob_Laplace_Pct": "16.7%",
+      "Prob_Recencia_Pct": "19.3%",
+      "IC_Wilson_95": "[1.8%, 40.4%]",
+      "Teorema_Rector": "Razón geométrica: $A/B = k_1/k_2 \\implies A = k_1 \\cdot x, B = k_2 \\cdot x$. La constante de proporcionalidad $x$ se des"
+    },
+    {
+      "Materia": "Razonamiento Verbal",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Aptitud Verbal: Extrapolación",
+      "Keywords": [
+        "extrapolacion"
+      ],
+      "Apariciones_Reales": 1,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "8.3%",
+      "Prob_Laplace_Pct": "14.3%",
+      "Prob_Recencia_Pct": "17.6%",
+      "IC_Wilson_95": "[1.5%, 35.4%]",
+      "Teorema_Rector": "Dominio de la norma estándar y análisis semántico-pragmático formal."
+    },
+    {
+      "Materia": "Álgebra",
+      "Area": "MATEMATICA",
+      "Tema": "Polinomios Homogéneos y Grados de Homogeneidad",
+      "Keywords": [
+        "polinomios",
+        "homogeneos",
+        "grados",
+        "homogeneidad"
+      ],
+      "Apariciones_Reales": 1,
+      "Total_PDFs_Area_Legibles": 10,
+      "Frecuencia_Empirica_Pct": "10.0%",
+      "Prob_Laplace_Pct": "16.7%",
+      "Prob_Recencia_Pct": "17.6%",
+      "IC_Wilson_95": "[1.8%, 40.4%]",
+      "Teorema_Rector": "Un polinomio $P(x, y)$ es homogéneo si la suma de los exponentes de sus variables (grado absoluto) es constante en todos"
+    },
+    {
+      "Materia": "Aritmética",
+      "Area": "MATEMATICA",
+      "Tema": "Sistemas de Numeración y Descomposición Polinómica",
+      "Keywords": [
+        "numeracion",
+        "descomposicion",
+        "polinomica"
+      ],
+      "Apariciones_Reales": 1,
+      "Total_PDFs_Area_Legibles": 10,
+      "Frecuencia_Empirica_Pct": "10.0%",
+      "Prob_Laplace_Pct": "16.7%",
+      "Prob_Recencia_Pct": "16.2%",
+      "IC_Wilson_95": "[1.8%, 40.4%]",
+      "Teorema_Rector": "Descomposición polinómica y cambio de base por divisiones sucesivas"
+    },
+    {
+      "Materia": "Razonamiento Matemático",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Cinemática y Problemas de Móviles",
+      "Keywords": [
+        "cinematica",
+        "moviles"
+      ],
+      "Apariciones_Reales": 1,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "8.3%",
+      "Prob_Laplace_Pct": "14.3%",
+      "Prob_Recencia_Pct": "16.0%",
+      "IC_Wilson_95": "[1.5%, 35.4%]",
+      "Teorema_Rector": "En el movimiento rectilíneo en sentidos contrarios, la velocidad relativa de aproximación es $v_{rel} = v_1 + v_2$."
+    },
+    {
+      "Materia": "Humanidades",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Historia del Perú: Periodo Precerámico y Formativo",
+      "Keywords": [
+        "preceramico",
+        "formativo"
+      ],
+      "Apariciones_Reales": 1,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "8.3%",
+      "Prob_Laplace_Pct": "14.3%",
+      "Prob_Recencia_Pct": "14.7%",
+      "IC_Wilson_95": "[1.5%, 35.4%]",
+      "Teorema_Rector": "Caral (3000 a.C.) carecía de cerámica pero articuló un intercambio dinámico entre pescadores del litoral y agricultores "
+    },
+    {
+      "Materia": "Química",
+      "Area": "FISICA_QUIMICA",
+      "Tema": "Estequiometría: Leyes Ponderales y Reactivo Limitante",
+      "Keywords": [
+        "leyes",
+        "ponderales",
+        "reactivo",
+        "limitante"
+      ],
+      "Apariciones_Reales": 1,
+      "Total_PDFs_Area_Legibles": 11,
+      "Frecuencia_Empirica_Pct": "9.1%",
+      "Prob_Laplace_Pct": "15.4%",
+      "Prob_Recencia_Pct": "12.3%",
+      "IC_Wilson_95": "[1.6%, 37.7%]",
+      "Teorema_Rector": "Relaciones masa-mol. Identificación de reactivo limitante por cociente moles/coeficiente"
+    },
+    {
+      "Materia": "Química",
+      "Area": "FISICA_QUIMICA",
+      "Tema": "Química Orgánica: Isomería de Cadena y Posición",
+      "Keywords": [
+        "isomeria",
+        "cadena",
+        "posicion"
+      ],
+      "Apariciones_Reales": 1,
+      "Total_PDFs_Area_Legibles": 11,
+      "Frecuencia_Empirica_Pct": "9.1%",
+      "Prob_Laplace_Pct": "15.4%",
+      "Prob_Recencia_Pct": "12.3%",
+      "IC_Wilson_95": "[1.6%, 37.7%]",
+      "Teorema_Rector": "Misma fórmula molecular, diferente estructura espacial o conectividad"
+    },
+    {
+      "Materia": "Humanidades",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Historia Universal: Feudalismo Medieval",
+      "Keywords": [
+        "feudalismo",
+        "medieval"
+      ],
+      "Apariciones_Reales": 1,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "8.3%",
+      "Prob_Laplace_Pct": "14.3%",
+      "Prob_Recencia_Pct": "11.7%",
+      "IC_Wilson_95": "[1.5%, 35.4%]",
+      "Teorema_Rector": "El homenaje era el juramento de lealtad personal del vasallo al señor, y la investidura era la entrega simbólica del feu"
+    },
+    {
+      "Materia": "Humanidades",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Geografía: Geodinámica Interna y Tectónica de Placas",
+      "Keywords": [
+        "geodinamica",
+        "interna",
+        "tectonica",
+        "placas"
+      ],
+      "Apariciones_Reales": 1,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "8.3%",
+      "Prob_Laplace_Pct": "14.3%",
+      "Prob_Recencia_Pct": "11.7%",
+      "IC_Wilson_95": "[1.5%, 35.4%]",
+      "Teorema_Rector": "El límite convergente destructivo donde la placa de Nazca se hunde bajo la Sudamericana genera la Fosa Marina del Perú y"
+    },
+    {
+      "Materia": "Razonamiento Matemático",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Planteo de Ecuaciones: Edades",
+      "Keywords": [
+        "edades"
+      ],
+      "Apariciones_Reales": 1,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "8.3%",
+      "Prob_Laplace_Pct": "14.3%",
+      "Prob_Recencia_Pct": "11.7%",
+      "IC_Wilson_95": "[1.5%, 35.4%]",
+      "Teorema_Rector": "La diferencia de edades entre dos personas permanece estrictamente constante a lo largo de cualquier tiempo cronológico."
+    },
+    {
+      "Materia": "Aritmética",
+      "Area": "MATEMATICA",
+      "Tema": "Regla de Mezcla y Grado Alcohólico",
+      "Keywords": [
+        "mezcla",
+        "grado",
+        "alcoholico"
+      ],
+      "Apariciones_Reales": 1,
+      "Total_PDFs_Area_Legibles": 10,
+      "Frecuencia_Empirica_Pct": "10.0%",
+      "Prob_Laplace_Pct": "16.7%",
+      "Prob_Recencia_Pct": "11.4%",
+      "IC_Wilson_95": "[1.8%, 40.4%]",
+      "Teorema_Rector": "Grado medio = (V1.G1 + V2.G2)/(V1 + V2)"
+    },
+    {
+      "Materia": "Trigonometría",
+      "Area": "MATEMATICA",
+      "Tema": "Resolución de Triángulos: Ley de Senos",
+      "Keywords": [
+        "senos"
+      ],
+      "Apariciones_Reales": 1,
+      "Total_PDFs_Area_Legibles": 10,
+      "Frecuencia_Empirica_Pct": "10.0%",
+      "Prob_Laplace_Pct": "16.7%",
+      "Prob_Recencia_Pct": "11.4%",
+      "IC_Wilson_95": "[1.8%, 40.4%]",
+      "Teorema_Rector": "a/sen(A) = b/sen(B) = c/sen(C) = 2R (donde R es el circunradio)"
+    },
+    {
+      "Materia": "Humanidades",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Historia del Perú: Virreinato y Reformas Borbónicas",
+      "Keywords": [
+        "virreinato",
+        "reformas",
+        "borbonicas"
+      ],
+      "Apariciones_Reales": 1,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "8.3%",
+      "Prob_Laplace_Pct": "14.3%",
+      "Prob_Recencia_Pct": "10.4%",
+      "IC_Wilson_95": "[1.5%, 35.4%]",
+      "Teorema_Rector": "Para mejorar el control administrativo y frenar el contrabando, los Borbones escindieron Nueva Granada (1717/1739) y Río"
+    },
+    {
+      "Materia": "Razonamiento Matemático",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Tanto por Ciento: Descuentos Sucesivos",
+      "Keywords": [
+        "descuentos",
+        "sucesivos"
+      ],
+      "Apariciones_Reales": 1,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "8.3%",
+      "Prob_Laplace_Pct": "14.3%",
+      "Prob_Recencia_Pct": "10.4%",
+      "IC_Wilson_95": "[1.5%, 35.4%]",
+      "Teorema_Rector": "Fórmula del descuento único: $D_u = d_1 + d_2 - \\frac{d_1 d_2}{100}$."
+    },
+    {
+      "Materia": "Aritmética",
+      "Area": "MATEMATICA",
+      "Tema": "Promedios (Aritmético, Geométrico y Armónico)",
+      "Keywords": [
+        "promedios",
+        "aritmetico",
+        "geometrico",
+        "armonico"
+      ],
+      "Apariciones_Reales": 0,
+      "Total_PDFs_Area_Legibles": 10,
+      "Frecuencia_Empirica_Pct": "0.0%",
+      "Prob_Laplace_Pct": "8.3%",
+      "Prob_Recencia_Pct": "7.1%",
+      "IC_Wilson_95": "[0.0%, 27.8%]",
+      "Teorema_Rector": "Para dos cantidades positivas $a$ y $b$: $MA = \\frac{a+b}{2}$, $MG = \\sqrt{ab}$, $MH = \\frac{2ab}{a+b}$. Multiplicando $"
+    },
+    {
+      "Materia": "Álgebra",
+      "Area": "MATEMATICA",
+      "Tema": "Teoría de Exponentes y Radicales Infinitos",
+      "Keywords": [
+        "exponentes",
+        "radicales",
+        "infinitos"
+      ],
+      "Apariciones_Reales": 0,
+      "Total_PDFs_Area_Legibles": 10,
+      "Frecuencia_Empirica_Pct": "0.0%",
+      "Prob_Laplace_Pct": "8.3%",
+      "Prob_Recencia_Pct": "7.1%",
+      "IC_Wilson_95": "[0.0%, 27.8%]",
+      "Teorema_Rector": "Propiedad de convergencia de radicales infinitos de la forma $x = \\sqrt{k + x} \\implies x^2 - x - k = 0$. Cuando $k = n("
+    },
+    {
+      "Materia": "Álgebra",
+      "Area": "MATEMATICA",
+      "Tema": "Ecuaciones Cuadráticas y Relaciones de Cardano-Viète",
+      "Keywords": [
+        "cuadraticas",
+        "cardano",
+        "viete"
+      ],
+      "Apariciones_Reales": 0,
+      "Total_PDFs_Area_Legibles": 10,
+      "Frecuencia_Empirica_Pct": "0.0%",
+      "Prob_Laplace_Pct": "8.3%",
+      "Prob_Recencia_Pct": "7.1%",
+      "IC_Wilson_95": "[0.0%, 27.8%]",
+      "Teorema_Rector": "Toda ecuación cuadrática mónicada de raíces $x_1$ y $x_2$ se expresa como $x^2 - Sx + P = 0$, donde $S = x_1 + x_2$ y $P"
+    },
+    {
+      "Materia": "Química",
+      "Area": "FISICA_QUIMICA",
+      "Tema": "Química Orgánica: Hidrocarburos Saturados (Alcanos)",
+      "Keywords": [
+        "hidrocarburos",
+        "saturados",
+        "alcanos"
+      ],
+      "Apariciones_Reales": 0,
+      "Total_PDFs_Area_Legibles": 11,
+      "Frecuencia_Empirica_Pct": "0.0%",
+      "Prob_Laplace_Pct": "7.7%",
+      "Prob_Recencia_Pct": "6.8%",
+      "IC_Wilson_95": "[0.0%, 25.9%]",
+      "Teorema_Rector": "Fórmula general C_n H_(2n+2). Nomenclatura IUPAC eligiendo la cadena más larga"
+    },
+    {
+      "Materia": "Humanidades",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Historia del Perú: República Aristocrática y Oncenio",
+      "Keywords": [
+        "republica",
+        "aristocratica",
+        "oncenio"
+      ],
+      "Apariciones_Reales": 0,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "0.0%",
+      "Prob_Laplace_Pct": "7.1%",
+      "Prob_Recencia_Pct": "6.5%",
+      "IC_Wilson_95": "[0.0%, 24.2%]",
+      "Teorema_Rector": "La oligarquía civilista agroexportadora y minera controló el Estado facilitando enclaves económicos extranjeros."
+    },
+    {
+      "Materia": "Humanidades",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Economía: Agregados Macroeconómicos (PBI)",
+      "Keywords": [
+        "pbi",
+        "agregados",
+        "macroeconomicos"
+      ],
+      "Apariciones_Reales": 0,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "0.0%",
+      "Prob_Laplace_Pct": "7.1%",
+      "Prob_Recencia_Pct": "6.5%",
+      "IC_Wilson_95": "[0.0%, 24.2%]",
+      "Teorema_Rector": "El PBI cuantifica la producción final dentro de las fronteras nacionales para evitar la doble contabilización de insumos"
+    },
+    {
+      "Materia": "Humanidades",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Filosofía: Periodo Presocrático",
+      "Keywords": [
+        "presocratico"
+      ],
+      "Apariciones_Reales": 0,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "0.0%",
+      "Prob_Laplace_Pct": "7.1%",
+      "Prob_Recencia_Pct": "6.5%",
+      "IC_Wilson_95": "[0.0%, 24.2%]",
+      "Teorema_Rector": "Tales identificó el agua como sustrato fundamental de la physis. Anaxímenes propuso el aire, Heráclito el fuego, Anaxima"
+    },
+    {
+      "Materia": "Razonamiento Matemático",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Sucesiones y Progresiones Aritméticas",
+      "Keywords": [
+        "sucesiones",
+        "progresiones",
+        "aritmeticas"
+      ],
+      "Apariciones_Reales": 0,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "0.0%",
+      "Prob_Laplace_Pct": "7.1%",
+      "Prob_Recencia_Pct": "6.5%",
+      "IC_Wilson_95": "[0.0%, 24.2%]",
+      "Teorema_Rector": "En toda progresión aritmética con término inicial $t_1$ y razón común $r$, el término general es $t_n = t_1 + (n-1)r$."
+    },
+    {
+      "Materia": "Razonamiento Matemático",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Series Geométricas Infinitas Convergentes",
+      "Keywords": [
+        "series",
+        "geometricas",
+        "infinitas",
+        "convergentes"
+      ],
+      "Apariciones_Reales": 0,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "0.0%",
+      "Prob_Laplace_Pct": "7.1%",
+      "Prob_Recencia_Pct": "6.5%",
+      "IC_Wilson_95": "[0.0%, 24.2%]",
+      "Teorema_Rector": "Para $|r| < 1$, la suma de infinitos términos de una progresión geométrica converge a $S = \\frac{t_1}{1-r}$."
+    },
+    {
+      "Materia": "Razonamiento Matemático",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Cronometría: Campanadas e Intervalos",
+      "Keywords": [
+        "campanadas",
+        "intervalos"
+      ],
+      "Apariciones_Reales": 0,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "0.0%",
+      "Prob_Laplace_Pct": "7.1%",
+      "Prob_Recencia_Pct": "6.5%",
+      "IC_Wilson_95": "[0.0%, 24.2%]",
+      "Teorema_Rector": "El tiempo transcurrido es directamente proporcional al número de intervalos entre campanadas, no al número de campanadas"
+    },
+    {
+      "Materia": "Razonamiento Matemático",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Reducción a la Unidad: Grifos y Desagües",
+      "Keywords": [
+        "grifos",
+        "desagues"
+      ],
+      "Apariciones_Reales": 0,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "0.0%",
+      "Prob_Laplace_Pct": "7.1%",
+      "Prob_Recencia_Pct": "6.5%",
+      "IC_Wilson_95": "[0.0%, 24.2%]",
+      "Teorema_Rector": "En una hora, el grifo $A$ llena $1/t_1$ y el $B$ llena $1/t_2$. Juntos llenan $1/t_1 + 1/t_2$ por hora."
+    },
+    {
+      "Materia": "Razonamiento Matemático",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Probabilidades: Regla de Laplace",
+      "Keywords": [
+        "laplace"
+      ],
+      "Apariciones_Reales": 0,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "0.0%",
+      "Prob_Laplace_Pct": "7.1%",
+      "Prob_Recencia_Pct": "6.5%",
+      "IC_Wilson_95": "[0.0%, 24.2%]",
+      "Teorema_Rector": "Probabilidad clásica de Laplace: $P(E) = \\frac{\\text{Casos Favorables}}{\\text{Casos Totales}}$. Con dos dados, el espaci"
+    },
+    {
+      "Materia": "Razonamiento Matemático",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Problemas de Trasvases",
+      "Keywords": [
+        "trasvases"
+      ],
+      "Apariciones_Reales": 0,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "0.0%",
+      "Prob_Laplace_Pct": "7.1%",
+      "Prob_Recencia_Pct": "6.5%",
+      "IC_Wilson_95": "[0.0%, 24.2%]",
+      "Teorema_Rector": "Algoritmo de trasvases optimizado respetando capacidades máximas."
+    },
+    {
+      "Materia": "Razonamiento Matemático",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Lógica Recreativa: Verdades y Mentiras",
+      "Keywords": [
+        "verdades",
+        "mentiras"
+      ],
+      "Apariciones_Reales": 0,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "0.0%",
+      "Prob_Laplace_Pct": "7.1%",
+      "Prob_Recencia_Pct": "6.5%",
+      "IC_Wilson_95": "[0.0%, 24.2%]",
+      "Teorema_Rector": "Las proposiciones contradictorias (Beto y Daniel) garantizan que entre ellas hay una verdad y una mentira."
+    },
+    {
+      "Materia": "Razonamiento Matemático",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Cortes y Secciones Longitudianles",
+      "Keywords": [
+        "cortes",
+        "secciones",
+        "longitudianles"
+      ],
+      "Apariciones_Reales": 0,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "0.0%",
+      "Prob_Laplace_Pct": "7.1%",
+      "Prob_Recencia_Pct": "6.5%",
+      "IC_Wilson_95": "[0.0%, 24.2%]",
+      "Teorema_Rector": "En una longitud abierta, el número de cortes es una unidad menor que el número de trozos resultantes."
+    },
+    {
+      "Materia": "Razonamiento Matemático",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Transmisión de Movimiento: Engranajes",
+      "Keywords": [
+        "engranajes"
+      ],
+      "Apariciones_Reales": 0,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "0.0%",
+      "Prob_Laplace_Pct": "7.1%",
+      "Prob_Recencia_Pct": "6.5%",
+      "IC_Wilson_95": "[0.0%, 24.2%]",
+      "Teorema_Rector": "El número de vueltas es inversamente proporcional al número de dientes de cada rueda dentada engranada."
+    },
+    {
+      "Materia": "Razonamiento Matemático",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Distribuciones Numéricas en Arreglos",
+      "Keywords": [
+        "distribuciones",
+        "numericas",
+        "arreglos"
+      ],
+      "Apariciones_Reales": 0,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "0.0%",
+      "Prob_Laplace_Pct": "7.1%",
+      "Prob_Recencia_Pct": "6.5%",
+      "IC_Wilson_95": "[0.0%, 24.2%]",
+      "Teorema_Rector": "Se analiza la relación aritmética entre los extremos para generar el término central: $c = a \\times b + 2$."
+    },
+    {
+      "Materia": "Razonamiento Matemático",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Pesadas y Balanza de Dos Platillos",
+      "Keywords": [
+        "pesadas",
+        "balanza",
+        "platillos"
+      ],
+      "Apariciones_Reales": 0,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "0.0%",
+      "Prob_Laplace_Pct": "7.1%",
+      "Prob_Recencia_Pct": "6.5%",
+      "IC_Wilson_95": "[0.0%, 24.2%]",
+      "Teorema_Rector": "Teorema de las pesas de Bachet (sistema ternario balanceado): Con $n$ pesas de potencias de 3 se pueden pesar exactament"
+    },
+    {
+      "Materia": "Razonamiento Matemático",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Rutas y Trayectorias Mínimas",
+      "Keywords": [
+        "rutas",
+        "trayectorias",
+        "minimas"
+      ],
+      "Apariciones_Reales": 0,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "0.0%",
+      "Prob_Laplace_Pct": "7.1%",
+      "Prob_Recencia_Pct": "6.5%",
+      "IC_Wilson_95": "[0.0%, 24.2%]",
+      "Teorema_Rector": "Se deben dar 3 pasos al Este y 2 pasos al Norte: $N = \\frac{(3+2)!}{3! 2!} = \\frac{5!}{3! 2!} = 10$."
+    },
+    {
+      "Materia": "Razonamiento Matemático",
+      "Area": "APTITUD_HUMANIDADES",
+      "Tema": "Suficiencia de Datos: Geometría",
+      "Keywords": [
+        "geometria"
+      ],
+      "Apariciones_Reales": 0,
+      "Total_PDFs_Area_Legibles": 12,
+      "Frecuencia_Empirica_Pct": "0.0%",
+      "Prob_Laplace_Pct": "7.1%",
+      "Prob_Recencia_Pct": "6.5%",
+      "IC_Wilson_95": "[0.0%, 24.2%]",
+      "Teorema_Rector": "En un triángulo rectángulo, con hipotenusa $c = 10$ y perímetro $a + b + c = 24$, se deduce $a + b = 14$ y $a^2 + b^2 = "
+    }
+  ]
+}
